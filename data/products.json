@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:29:28.374622+00:00",
+  "generatedAt": "2027-01-02T00:59:13.795398+00:00",
   "countries": {
     "si": {
       "label": "Lidl Slovenija",
@@ -288,7 +288,7 @@
           "priceEur": 9.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
           "availabilityBadge": "Od 02.01. do 03.01.",
           "category": "Svjetovi potreba/Uradi sam i vrt/ručni alati",
@@ -346,7 +346,7 @@
           "priceEur": 14.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
           "availabilityBadge": "Od 02.01. do 03.01.",
           "category": "Svjetovi potreba/Uradi sam i vrt/akumulatorski alati",
@@ -880,13 +880,9 @@
           "availableFrom": "2027-01-10T23:00:00+00:00",
           "availableUntil": "2027-01-16T22:59:59+00:00",
           "isPerformance": false,
-          "status": "changed",
-          "changedFields": [
-            "price"
-          ],
-          "previous": {
-            "price": 29.99
-          }
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100407816,
@@ -942,13 +938,9 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": false,
-          "status": "changed",
-          "changedFields": [
-            "price"
-          ],
-          "previous": {
-            "price": 14.99
-          }
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100386160,
@@ -1016,19 +1008,19 @@
           "id": 100394309,
           "key": "480901",
           "ean": "480901",
-          "title": "PARKSIDE PERFORMANCE® 12 V Akku-Exzenterschleifer »PAESP 12-Li A1« / Akku-Schwingschleifer »PASSP 12-Li A1«, ohne Akku und Ladegerät (Schwingschleifer)",
-          "shortTitle": "PARKSIDE PERFORMANCE® 12 V Akku-Exzenterschleifer »PAESP 12-Li A1« / Akku-Schwingschleifer »PASSP 12-Li A1«, ohne Akku und Ladegerät (Schwingschleifer)",
-          "image": "https://www.lidl.de/assets/gcp322972e21aa14c94bb7f3782f51f8f13.jpg",
+          "title": "PARKSIDE PERFORMANCE® 12 V Akku-Exzenterschleifer »PAESP 12-Li A1« / Akku-Schwingschleifer »PASSP 12-Li A1«, ohne Akku und Ladegerät",
+          "shortTitle": "12 V Akku-Exzenterschleifer »PAESP 12-Li A1« / Akku-Schwingschleifer »PASSP 12-Li A1«, ohne Akku und Ladegerät",
+          "image": "https://www.lidl.de/assets/gcp2e64a9dbe421408ca6fc479a17422a39.jpg",
           "brand": "PARKSIDE PERFORMANCE®",
           "price": 36.99,
           "priceEur": 36.99,
           "currency": "EUR",
-          "online": null,
-          "inStoreNow": null,
-          "onlineAvailable": true,
-          "availabilityBadge": "lieferbar",
+          "online": true,
+          "inStoreNow": false,
+          "onlineAvailable": false,
+          "availabilityBadge": "demnächst bestellbar",
           "category": "Bedürfniswelten/Baumarkt & Garten/Akkuwerkzeuge",
-          "url": "https://www.lidl.de/p/parkside-performance-12-v-akku-exzenterschleifer-paesp-12-li-a1-akku-schwingschleifer-passp-12-li-a1-ohne-akku-und-ladegeraet/p100394309002",
+          "url": "https://www.lidl.de/p/parkside-performance-12-v-akku-exzenterschleifer-paesp-12-li-a1-akku-schwingschleifer-passp-12-li-a1-ohne-akku-und-ladegeraet/p100394309",
           "warrantyYears": null,
           "isX20vTeam": false,
           "competitorReference": null,
@@ -1041,9 +1033,48 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": true,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
+          "status": "changed",
+          "changedFields": [
+            "online"
+          ],
+          "previous": {
+            "online": null
+          }
+        },
+        {
+          "id": 100395394,
+          "key": "505108",
+          "ean": "505108",
+          "title": "PARKSIDE PERFORMANCE® 20 V / 4 Ah Smart-Akku »PAPS 204 B1«, mit Cell Balancing",
+          "shortTitle": "20 V / 4 Ah Smart-Akku »PAPS 204 B1«, mit Cell Balancing",
+          "image": "https://www.lidl.de/assets/gcpfb5179b3218c4351b70756d35c2d7077.jpg",
+          "brand": "PARKSIDE PERFORMANCE®",
+          "price": 42.99,
+          "priceEur": 42.99,
+          "currency": "EUR",
+          "online": true,
+          "inStoreNow": false,
+          "onlineAvailable": true,
+          "availabilityBadge": "lieferbar",
+          "category": "Bedürfniswelten/Baumarkt & Garten/Akkuwerkzeuge",
+          "url": "https://www.lidl.de/p/parkside-performance-20-v-4-ah-smart-akku-paps-204-b1-mit-cell-balancing/p100395394",
+          "warrantyYears": null,
+          "isX20vTeam": true,
+          "competitorReference": null,
+          "worthIt": true,
+          "worthItReasons": [
+            {
+              "type": "performance"
+            },
+            {
+              "type": "x20v"
+            }
+          ],
+          "availableFrom": null,
+          "availableUntil": null,
+          "isPerformance": true,
+          "status": "new",
+          "changedFields": []
         },
         {
           "id": 100399758,
@@ -1089,38 +1120,6 @@
           "status": "same",
           "changedFields": [],
           "previous": {}
-        },
-        {
-          "id": 100407810,
-          "key": "540712",
-          "ean": "540712",
-          "title": "PARKSIDE PERFORMANCE® 20 V / 12 A Smart-Akku-Ladegerät »PLGS 2012 A1«, ohne Akku",
-          "shortTitle": "20 V / 12 A Smart-Akku-Ladegerät »PLGS 2012 A1«, ohne Akku",
-          "image": "https://www.lidl.de/assets/gcp1fbb10d7c2bd4580a803117f1c0a46a0.jpg",
-          "brand": "PARKSIDE PERFORMANCE®",
-          "price": 34.99,
-          "priceEur": 34.99,
-          "currency": "EUR",
-          "online": true,
-          "inStoreNow": false,
-          "onlineAvailable": true,
-          "availabilityBadge": "lieferbar",
-          "category": "Bedürfniswelten/Baumarkt & Garten/Akkuwerkzeuge",
-          "url": "https://www.lidl.de/p/parkside-performance-20-v-12-a-smart-akku-ladegeraet-plgs-2012-a1-ohne-akku/p100407810",
-          "warrantyYears": null,
-          "isX20vTeam": false,
-          "competitorReference": null,
-          "worthIt": true,
-          "worthItReasons": [
-            {
-              "type": "performance"
-            }
-          ],
-          "availableFrom": null,
-          "availableUntil": null,
-          "isPerformance": true,
-          "status": "new",
-          "changedFields": []
         },
         {
           "id": 100383175,
@@ -1939,13 +1938,9 @@
           "availableFrom": null,
           "availableUntil": "2026-09-12T21:59:59+00:00",
           "isPerformance": false,
-          "status": "changed",
-          "changedFields": [
-            "price"
-          ],
-          "previous": {
-            "price": 49.99
-          }
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100397988,
@@ -2677,8 +2672,8 @@
       ],
       "numFound": 920,
       "brandCounts": {
-        "PARKSIDE": 771,
-        "PARKSIDE PERFORMANCE": 140,
+        "PARKSIDE": 770,
+        "PARKSIDE PERFORMANCE": 141,
         "LUPILU": 5,
         "SILVERCREST KITCHEN TOOLS": 3,
         "PLAYTIVE": 1
@@ -4073,19 +4068,19 @@
           "id": 100395547,
           "key": "484035",
           "ean": "484035",
-          "title": "PARKSIDE® Pull-over de Noël pour homme",
-          "shortTitle": "Pull-over de Noël pour homme",
-          "image": "https://www.lidl.fr/assets/gcp20839c2cbb624bb88a6e58f3a28f5300.jpg",
+          "title": "PARKSIDE® Pull-over de Noël pour homme (rouge, S)",
+          "shortTitle": "PARKSIDE® Pull-over de Noël pour homme (rouge, S)",
+          "image": "https://www.lidl.fr/assets/gcp7fcc060a76624fe8a177717ee8a6b96f.jpg",
           "brand": "PARKSIDE®",
           "price": 11.99,
           "priceEur": 11.99,
           "currency": "EUR",
-          "online": true,
-          "inStoreNow": false,
+          "online": null,
+          "inStoreNow": null,
           "onlineAvailable": true,
           "availabilityBadge": "Disponible à la livraison",
           "category": "Mondes de besoins/Bricolage & Jardinage/Vêtements de travail",
-          "url": "https://www.lidl.fr/p/parkside-pull-over-de-noel-pour-homme/p100395547",
+          "url": "https://www.lidl.fr/p/parkside-pull-over-de-noel-pour-homme/p100395547006",
           "warrantyYears": null,
           "isX20vTeam": false,
           "competitorReference": null,
@@ -4094,9 +4089,13 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
+          "status": "changed",
+          "changedFields": [
+            "online"
+          ],
+          "previous": {
+            "online": true
+          }
         },
         {
           "id": 100406350,
@@ -4338,8 +4337,9 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": false,
-          "status": "new",
-          "changedFields": []
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100410178,
@@ -4462,10 +4462,10 @@
           "previous": {}
         }
       ],
-      "numFound": 1002,
+      "numFound": 1004,
       "brandCounts": {
-        "PARKSIDE": 819,
-        "PARKSIDE PERFORMANCE": 176,
+        "PARKSIDE": 820,
+        "PARKSIDE PERFORMANCE": 177,
         "LUPILU": 4,
         "SILVERCREST KITCHEN TOOLS": 3
       }
@@ -4603,8 +4603,9 @@
           "availableFrom": null,
           "availableUntil": "2026-09-24T21:59:59+00:00",
           "isPerformance": false,
-          "status": "new",
-          "changedFields": []
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100413201,
@@ -5193,8 +5194,8 @@
           "shortTitle": "Zestaw wiertarko-wkrętarki akumulatorowej 20 V „PABS 20-Li I9”, z akumulatorem i ładowarką.",
           "image": "https://www.lidl.pl/assets/gcp287ad2c8e16d4ff1a6640de921297261.jpg",
           "brand": "PARKSIDE®",
-          "price": 229.0,
-          "priceEur": 53.81,
+          "price": 329.0,
+          "priceEur": 77.31,
           "currency": "PLN",
           "online": true,
           "inStoreNow": false,
@@ -5215,7 +5216,7 @@
             "price"
           ],
           "previous": {
-            "price": 329.0
+            "price": 229.0
           }
         },
         {
@@ -5648,13 +5649,9 @@
           "availableFrom": null,
           "availableUntil": "2026-11-28T22:59:59+00:00",
           "isPerformance": false,
-          "status": "changed",
-          "changedFields": [
-            "online"
-          ],
-          "previous": {
-            "online": true
-          }
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100408835,
@@ -6327,10 +6324,10 @@
           "previous": {}
         }
       ],
-      "numFound": 839,
+      "numFound": 837,
       "brandCounts": {
         "PARKSIDE": 680,
-        "PARKSIDE PERFORMANCE": 157,
+        "PARKSIDE PERFORMANCE": 155,
         "LUPILU": 2
       }
     },
@@ -6778,6 +6775,38 @@
           "previous": {}
         },
         {
+          "id": 100381102,
+          "key": "460913",
+          "ean": "460913",
+          "title": "PARKSIDE PERFORMANCE® 20 V 8 Ah Batería inteligente",
+          "shortTitle": "20 V 8 Ah Batería inteligente",
+          "image": "https://www.lidl.es/assets/gcp45d05c88b30b448183000021a038b67d.jpeg",
+          "brand": "PARKSIDE PERFORMANCE®",
+          "price": 59.99,
+          "priceEur": 59.99,
+          "currency": "EUR",
+          "online": true,
+          "inStoreNow": false,
+          "onlineAvailable": true,
+          "availabilityBadge": "Disponible online",
+          "category": "Mundos de necesidad/Tienda de bricolaje y jardín/Herramientas a batería",
+          "url": "https://www.lidl.es/p/parkside-performance-20-v-8-ah-bateria-inteligente/p100381102",
+          "warrantyYears": null,
+          "isX20vTeam": false,
+          "competitorReference": null,
+          "worthIt": true,
+          "worthItReasons": [
+            {
+              "type": "performance"
+            }
+          ],
+          "availableFrom": null,
+          "availableUntil": null,
+          "isPerformance": true,
+          "status": "new",
+          "changedFields": []
+        },
+        {
           "id": 100395394,
           "key": "505108",
           "ean": "505108",
@@ -6905,6 +6934,38 @@
           "previous": {}
         },
         {
+          "id": 100391222,
+          "key": "479364",
+          "ean": "479364",
+          "title": "PARKSIDE® Atornillador de impacto a batería de 20V »PDSSA 20-Li B2«, sin batería ni cargador.",
+          "shortTitle": "Atornillador de impacto a batería de 20V »PDSSA 20-Li B2«, sin batería ni cargador.",
+          "image": "https://www.lidl.es/assets/gcpa1fd2d928b704d2b82951676c7c723d4.png",
+          "brand": "PARKSIDE®",
+          "price": 23.99,
+          "priceEur": 23.99,
+          "currency": "EUR",
+          "online": true,
+          "inStoreNow": false,
+          "onlineAvailable": true,
+          "availabilityBadge": "Disponible online",
+          "category": "Mundos de necesidad/Tienda de bricolaje y jardín/Herramientas a batería",
+          "url": "https://www.lidl.es/p/parkside-atornillador-de-impacto-a-bateria-de-20v-pdssa-20-li-b2-sin-bateria-ni-cargador/p100391222",
+          "warrantyYears": null,
+          "isX20vTeam": true,
+          "competitorReference": null,
+          "worthIt": true,
+          "worthItReasons": [
+            {
+              "type": "x20v"
+            }
+          ],
+          "availableFrom": null,
+          "availableUntil": null,
+          "isPerformance": false,
+          "status": "new",
+          "changedFields": []
+        },
+        {
           "id": 100400798,
           "key": "497012",
           "ean": "497012",
@@ -6958,13 +7019,9 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": false,
-          "status": "changed",
-          "changedFields": [
-            "price"
-          ],
-          "previous": {
-            "price": 24.99
-          }
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100396656,
@@ -7185,13 +7242,9 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": false,
-          "status": "changed",
-          "changedFields": [
-            "price"
-          ],
-          "previous": {
-            "price": 20.99
-          }
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100397993,
@@ -7510,13 +7563,9 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": false,
-          "status": "changed",
-          "changedFields": [
-            "price"
-          ],
-          "previous": {
-            "price": 22.99
-          }
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100345052,
@@ -7742,39 +7791,6 @@
           "previous": {}
         },
         {
-          "id": 100406887,
-          "key": "540913",
-          "ean": "540913",
-          "title": "PARKSIDE® Cargador doble para batería de 20 V / 2 x 4,5 A »PDSLG 20 B1«, sin batería.",
-          "shortTitle": "Cargador doble para batería de 20 V / 2 x 4,5 A »PDSLG 20 B1«, sin batería.",
-          "image": "https://www.lidl.es/assets/gcp7445cdec12244b5f91e79471452a11f2.jpg",
-          "brand": "PARKSIDE®",
-          "price": 24.99,
-          "priceEur": 24.99,
-          "currency": "EUR",
-          "online": true,
-          "inStoreNow": false,
-          "onlineAvailable": true,
-          "availabilityBadge": "Disponible online",
-          "category": "Mundos de necesidad/Tienda de bricolaje y jardín/Herramientas a batería",
-          "url": "https://www.lidl.es/p/parkside-cargador-doble-para-bateria-de-20-v-2-x-4-5-a-pdslg-20-b1-sin-bateria/p100406887",
-          "warrantyYears": null,
-          "isX20vTeam": true,
-          "competitorReference": null,
-          "worthIt": true,
-          "worthItReasons": [
-            {
-              "type": "x20v"
-            }
-          ],
-          "availableFrom": null,
-          "availableUntil": null,
-          "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
-        },
-        {
           "id": 100406323,
           "key": "508283",
           "ean": "508283",
@@ -7897,34 +7913,6 @@
           "status": "same",
           "changedFields": [],
           "previous": {}
-        },
-        {
-          "id": 100407197,
-          "key": "541176",
-          "ean": "541176",
-          "title": "PARKSIDE® Minisierra de poda recargable 12 V",
-          "shortTitle": "Minisierra de poda recargable 12 V",
-          "image": "https://www.lidl.es/assets/gcpba44c35f5d6047d38096a1f55a6a2196.jpg",
-          "brand": "PARKSIDE®",
-          "price": 28.99,
-          "priceEur": 28.99,
-          "currency": "EUR",
-          "online": true,
-          "inStoreNow": false,
-          "onlineAvailable": true,
-          "availabilityBadge": "Disponible online",
-          "category": "Mundos de necesidad/Tienda de bricolaje y jardín/Herramientas a batería",
-          "url": "https://www.lidl.es/p/parkside-minisierra-de-poda-recargable-12-v/p100407197",
-          "warrantyYears": null,
-          "isX20vTeam": false,
-          "competitorReference": null,
-          "worthIt": false,
-          "worthItReasons": [],
-          "availableFrom": null,
-          "availableUntil": null,
-          "isPerformance": false,
-          "status": "new",
-          "changedFields": []
         },
         {
           "id": 100398430,
@@ -8195,13 +8183,9 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": false,
-          "status": "changed",
-          "changedFields": [
-            "price"
-          ],
-          "previous": {
-            "price": 9.99
-          }
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100386704,
@@ -8237,10 +8221,10 @@
           "previous": {}
         }
       ],
-      "numFound": 860,
+      "numFound": 855,
       "brandCounts": {
-        "PARKSIDE": 709,
-        "PARKSIDE PERFORMANCE": 145,
+        "PARKSIDE": 703,
+        "PARKSIDE PERFORMANCE": 146,
         "LUPILU": 3,
         "SILVERCREST KITCHEN TOOLS": 3
       }
@@ -8511,8 +8495,8 @@
           "currency": "CZK",
           "online": null,
           "inStoreNow": null,
-          "onlineAvailable": false,
-          "availabilityBadge": "Již brzy skladem",
+          "onlineAvailable": true,
+          "availabilityBadge": "Skladem online",
           "category": "Světy potřeb/Obchod pro kutily a zahrada/Bateriové nástroje",
           "url": "https://www.lidl.cz/p/parkside-performance-aku-vibracni-bruska-pamsp-20-li-a1-aku-excentricka-bruska-paesp-20-li-a1-bez-akumulatoru-a-nabijecky/p100383175002",
           "warrantyYears": null,
@@ -8932,8 +8916,8 @@
           "shortTitle": "Sada vrtacích a šroubovacích nástavců, 12dílná / Sada na závěsové otvory, 7dílná",
           "image": "https://www.lidl.cz/assets/gcpff548ef8fc5a4fdfbd6d35249d834e8a.png",
           "brand": "PARKSIDE®",
-          "price": 249.9,
-          "priceEur": 10.0,
+          "price": 169.9,
+          "priceEur": 6.8,
           "currency": "CZK",
           "online": true,
           "inStoreNow": false,
@@ -8949,9 +8933,13 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
+          "status": "changed",
+          "changedFields": [
+            "price"
+          ],
+          "previous": {
+            "price": 249.9
+          }
         },
         {
           "id": 100414311,
@@ -8982,13 +8970,9 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": true,
-          "status": "changed",
-          "changedFields": [
-            "online"
-          ],
-          "previous": {
-            "online": true
-          }
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100405196,
@@ -9019,13 +9003,9 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": true,
-          "status": "changed",
-          "changedFields": [
-            "online"
-          ],
-          "previous": {
-            "online": null
-          }
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100413345,
@@ -9143,13 +9123,9 @@
           "availableFrom": null,
           "availableUntil": "2026-02-08T22:59:59+00:00",
           "isPerformance": false,
-          "status": "changed",
-          "changedFields": [
-            "price"
-          ],
-          "previous": {
-            "price": 19.9
-          }
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100413283,
@@ -9238,13 +9214,9 @@
           "availableFrom": null,
           "availableUntil": "2026-11-15T22:59:59+00:00",
           "isPerformance": false,
-          "status": "changed",
-          "changedFields": [
-            "price"
-          ],
-          "previous": {
-            "price": 169.9
-          }
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100410523,
@@ -9395,8 +9367,9 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": false,
-          "status": "new",
-          "changedFields": []
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100406350,
@@ -9546,6 +9519,34 @@
           "status": "same",
           "changedFields": [],
           "previous": {}
+        },
+        {
+          "id": 100416244,
+          "key": "534592",
+          "ean": "534592",
+          "title": "PARKSIDE® Pánské triko, 3 kusy",
+          "shortTitle": "Pánské triko, 3 kusy",
+          "image": "https://www.lidl.cz/assets/gcpcc500ca3b6a747c3ae4eafbc29a1dabc.png",
+          "brand": "PARKSIDE®",
+          "price": 279.9,
+          "priceEur": 11.2,
+          "currency": "CZK",
+          "online": true,
+          "inStoreNow": false,
+          "onlineAvailable": false,
+          "availabilityBadge": "Již brzy skladem",
+          "category": "Světy potřeb/Obchod pro kutily a zahrada/Pracovní oděvy",
+          "url": "https://www.lidl.cz/p/parkside-panske-triko-3-kusy/p100416244",
+          "warrantyYears": null,
+          "isX20vTeam": false,
+          "competitorReference": null,
+          "worthIt": false,
+          "worthItReasons": [],
+          "availableFrom": null,
+          "availableUntil": null,
+          "isPerformance": false,
+          "status": "new",
+          "changedFields": []
         },
         {
           "id": 100412970,
@@ -10231,11 +10232,11 @@
           "previous": {}
         }
       ],
-      "numFound": 1293,
+      "numFound": 1289,
       "brandCounts": {
-        "PARKSIDE": 988,
-        "PARKSIDE PERFORMANCE": 296,
-        "LUPILU": 5,
+        "PARKSIDE": 986,
+        "PARKSIDE PERFORMANCE": 295,
+        "LUPILU": 4,
         "SILVERCREST KITCHEN TOOLS": 3,
         "PLAYTIVE": 1
       }
@@ -10279,6 +10280,38 @@
           "previous": {}
         },
         {
+          "id": 100391199,
+          "key": "479369",
+          "ean": "479369",
+          "title": "PARKSIDE® Aku vŕtací skrutkovač PABS 20-Li I9 – bez akumulátora",
+          "shortTitle": "Aku vŕtací skrutkovač PABS 20-Li I9 – bez akumulátora",
+          "image": "https://www.lidl.sk/assets/gcp3bc1e6d5bc9b4b08999da5281c01640e.jpg",
+          "brand": "PARKSIDE®",
+          "price": 24.99,
+          "priceEur": 24.99,
+          "currency": "EUR",
+          "online": true,
+          "inStoreNow": false,
+          "onlineAvailable": false,
+          "availabilityBadge": "Aj v predajniach od 18.01. - 24.01.",
+          "category": "Svety potrieb/Obchod pre domácich majstrov a záhrada/Nástroje na batérie",
+          "url": "https://www.lidl.sk/p/parkside-aku-vrtaci-skrutkovac-pabs-20-li-i9-bez-akumulatora/p100391199",
+          "warrantyYears": null,
+          "isX20vTeam": true,
+          "competitorReference": null,
+          "worthIt": true,
+          "worthItReasons": [
+            {
+              "type": "x20v"
+            }
+          ],
+          "availableFrom": "2027-01-17T23:00:00+00:00",
+          "availableUntil": "2027-01-24T22:59:59+00:00",
+          "isPerformance": false,
+          "status": "new",
+          "changedFields": []
+        },
+        {
           "id": 100405709,
           "key": "506431",
           "ean": "506431",
@@ -10292,7 +10325,7 @@
           "online": true,
           "inStoreNow": false,
           "onlineAvailable": false,
-          "availabilityBadge": "Čoskoro dostupné",
+          "availabilityBadge": "Aj v predajniach od 18.01. - 24.01.",
           "category": "Svety potrieb/Obchod pre domácich majstrov a záhrada/Nástroje na batérie",
           "url": "https://www.lidl.sk/p/parkside-performance-aku-razovy-utahovak-ppdssa-20-li-b2-bez-akumulatora/p100405709",
           "warrantyYears": null,
@@ -10307,12 +10340,18 @@
               "type": "x20v"
             }
           ],
-          "availableFrom": null,
-          "availableUntil": "2026-05-31T21:59:59+00:00",
+          "availableFrom": "2027-01-17T23:00:00+00:00",
+          "availableUntil": "2027-01-24T22:59:59+00:00",
           "isPerformance": true,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
+          "status": "changed",
+          "changedFields": [
+            "availableFrom",
+            "availableUntil"
+          ],
+          "previous": {
+            "availableFrom": null,
+            "availableUntil": "2026-05-31T21:59:59+00:00"
+          }
         },
         {
           "id": 100407810,
@@ -10719,13 +10758,9 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": false,
-          "status": "changed",
-          "changedFields": [
-            "price"
-          ],
-          "previous": {
-            "price": 24.99
-          }
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100396674,
@@ -11506,39 +11541,6 @@
           "previous": {}
         },
         {
-          "id": 100408097,
-          "key": "513953",
-          "ean": "513953",
-          "title": "PARKSIDE® Aku fúkač lístia 20 V PALB 20 A1 - bez akumulátora",
-          "shortTitle": "Aku fúkač lístia 20 V PALB 20 A1 - bez akumulátora",
-          "image": "https://www.lidl.sk/assets/gcpb27ccf78cbe14ad5b8e5b62e78c83b9f.jpg",
-          "brand": "PARKSIDE®",
-          "price": 21.99,
-          "priceEur": 21.99,
-          "currency": "EUR",
-          "online": true,
-          "inStoreNow": false,
-          "onlineAvailable": true,
-          "availabilityBadge": "Na sklade",
-          "category": "Svety potrieb/Obchod pre domácich majstrov a záhrada/Záhradné vybavenie a záhradné náradie",
-          "url": "https://www.lidl.sk/p/parkside-aku-fukac-listia-20-v-palb-20-a1-bez-akumulatora/p100408097",
-          "warrantyYears": null,
-          "isX20vTeam": true,
-          "competitorReference": null,
-          "worthIt": true,
-          "worthItReasons": [
-            {
-              "type": "x20v"
-            }
-          ],
-          "availableFrom": null,
-          "availableUntil": "2026-08-23T21:59:59+00:00",
-          "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
-        },
-        {
           "id": 100368824,
           "key": "410917",
           "ean": "410917",
@@ -12175,10 +12177,10 @@
           "previous": {}
         }
       ],
-      "numFound": 1475,
+      "numFound": 1482,
       "brandCounts": {
-        "PARKSIDE": 1191,
-        "PARKSIDE PERFORMANCE": 277,
+        "PARKSIDE": 1200,
+        "PARKSIDE PERFORMANCE": 275,
         "LUPILU": 4,
         "SILVERCREST KITCHEN TOOLS": 3
       }
@@ -12217,8 +12219,9 @@
           "availableFrom": "2027-01-08T00:00:00+00:00",
           "availableUntil": "2027-01-10T23:59:59+00:00",
           "isPerformance": true,
-          "status": "new",
-          "changedFields": []
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 11103149,
@@ -12261,9 +12264,9 @@
           "priceEur": 49.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Oficina e ferragens",
           "url": "https://www.lidl.pt/p/parkside-carrinho-transporte-para-escadas/p11111747",
           "warrantyYears": null,
@@ -12290,9 +12293,9 @@
           "priceEur": 14.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Ferramentas de bateria",
           "url": "https://www.lidl.pt/p/parkside-chave-de-parafusos-com-pontas-4-v/p11111763",
           "warrantyYears": null,
@@ -12319,9 +12322,9 @@
           "priceEur": 19.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Oficina e ferragens",
           "url": "https://www.lidl.pt/p/parkside-mochila-para-ferramentas/p11112383",
           "warrantyYears": null,
@@ -12348,9 +12351,9 @@
           "priceEur": 24.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Ferramentas manuais",
           "url": "https://www.lidl.pt/p/parkside-alicate-para-rebitar-com-acessorios/p11120172",
           "warrantyYears": null,
@@ -12390,8 +12393,9 @@
           "availableFrom": "2027-01-08T00:00:00+00:00",
           "availableUntil": "2027-01-10T23:59:59+00:00",
           "isPerformance": false,
-          "status": "new",
-          "changedFields": []
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 11128363,
@@ -12405,9 +12409,9 @@
           "priceEur": 39.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Ferramentas de bateria",
           "url": "https://www.lidl.pt/p/parkside-aparafusadora-20-v-com-bateria/p11128363",
           "warrantyYears": null,
@@ -12447,8 +12451,9 @@
           "availableFrom": "2027-01-08T00:00:00+00:00",
           "availableUntil": "2027-01-10T23:59:59+00:00",
           "isPerformance": false,
-          "status": "new",
-          "changedFields": []
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 11043976,
@@ -12462,9 +12467,9 @@
           "priceEur": 9.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Oficina e ferragens",
           "url": "https://www.lidl.pt/p/parkside-conjunto-de-brocas/p11043976",
           "warrantyYears": null,
@@ -12491,9 +12496,9 @@
           "priceEur": 9.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Ferramentas manuais",
           "url": "https://www.lidl.pt/p/parkside-conjunto-de-roquetes-e-pontas/p11083874",
           "warrantyYears": null,
@@ -12520,9 +12525,9 @@
           "priceEur": 6.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Construção e renovação",
           "url": "https://www.lidl.pt/p/parkside-conjunto-de-lonas-de-protecao/p11083927",
           "warrantyYears": null,
@@ -12549,9 +12554,9 @@
           "priceEur": 3.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Ferramentas manuais",
           "url": "https://www.lidl.pt/p/parkside-conjunto-de-espatulas-copos-de-gesso/p11084037",
           "warrantyYears": null,
@@ -12578,9 +12583,9 @@
           "priceEur": 24.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Ferramentas eléctricas",
           "url": "https://www.lidl.pt/p/parkside-berbequim-de-percussao-750-w/p11102016",
           "warrantyYears": null,
@@ -12607,9 +12612,9 @@
           "priceEur": 7.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Oficina e ferragens",
           "url": "https://www.lidl.pt/p/parkside-conjunto-de-transporte-de-moveis/p11102027",
           "warrantyYears": null,
@@ -12636,9 +12641,9 @@
           "priceEur": 99.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Oficina e ferragens",
           "url": "https://www.lidl.pt/p/parkside-escada-multifuncional/p11102030",
           "warrantyYears": null,
@@ -12665,9 +12670,9 @@
           "priceEur": 2.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Ferramentas manuais",
           "url": "https://www.lidl.pt/p/parkside-conjunto-de-x-atos/p11102050",
           "warrantyYears": null,
@@ -12736,8 +12741,9 @@
           "availableFrom": "2027-01-08T00:00:00+00:00",
           "availableUntil": "2027-01-10T23:59:59+00:00",
           "isPerformance": false,
-          "status": "new",
-          "changedFields": []
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 11103343,
@@ -12751,9 +12757,9 @@
           "priceEur": 3.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Oficina e ferragens",
           "url": "https://www.lidl.pt/p/parkside-espatulas-raspadores/p11103343",
           "warrantyYears": null,
@@ -12793,8 +12799,9 @@
           "availableFrom": "2027-01-04T00:00:00+00:00",
           "availableUntil": "2027-01-10T23:59:59+00:00",
           "isPerformance": false,
-          "status": "new",
-          "changedFields": []
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 11111640,
@@ -12825,8 +12832,9 @@
           "availableFrom": "2027-01-08T00:00:00+00:00",
           "availableUntil": "2027-01-10T23:59:59+00:00",
           "isPerformance": true,
-          "status": "new",
-          "changedFields": []
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 11111695,
@@ -12853,8 +12861,9 @@
           "availableFrom": "2027-01-08T00:00:00+00:00",
           "availableUntil": "2027-01-10T23:59:59+00:00",
           "isPerformance": false,
-          "status": "new",
-          "changedFields": []
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 11111720,
@@ -12868,9 +12877,9 @@
           "priceEur": 7.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Oficina e ferragens",
           "url": "https://www.lidl.pt/p/parkside-projetor-led-10-w/p11111720",
           "warrantyYears": null,
@@ -12897,9 +12906,9 @@
           "priceEur": 19.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Oficina e ferragens",
           "url": "https://www.lidl.pt/p/parkside-auxiliar-de-transporte-universal/p11111744",
           "warrantyYears": null,
@@ -12926,9 +12935,9 @@
           "priceEur": 2.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Construção e renovação",
           "url": "https://www.lidl.pt/p/parkside-conjunto-de-pinceis-planos/p11112244",
           "warrantyYears": null,
@@ -12955,9 +12964,9 @@
           "priceEur": 2.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Ferramentas manuais",
           "url": "https://www.lidl.pt/p/parkside-alicate/p11115249",
           "warrantyYears": null,
@@ -13026,8 +13035,9 @@
           "availableFrom": "2027-01-08T00:00:00+00:00",
           "availableUntil": "2027-01-10T23:59:59+00:00",
           "isPerformance": false,
-          "status": "new",
-          "changedFields": []
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 11120894,
@@ -13041,9 +13051,9 @@
           "priceEur": 39.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Ferramentas manuais",
           "url": "https://www.lidl.pt/p/parkside-conjunto-de-chaves-de-caixa/p11120894",
           "warrantyYears": null,
@@ -13070,9 +13080,9 @@
           "priceEur": 21.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Ferramentas manuais",
           "url": "https://www.lidl.pt/p/parkside-conjunto-de-mala-com-ferramentas/p11121251",
           "warrantyYears": null,
@@ -13099,9 +13109,9 @@
           "priceEur": 21.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "Disponível na loja de 02.01. a 03.01.",
+          "availabilityBadge": "Disponível na loja 02.01. - 03.01.",
           "category": "Mundos de necessidade/Loja de bricolage e jardim/Ferramentas eléctricas",
           "url": "https://www.lidl.pt/p/parkside-laser-de-linhas-cruzadas-com-tripe/p11121284",
           "warrantyYears": null,
@@ -15037,8 +15047,9 @@
           "availableFrom": "2026-12-23T00:00:00+00:00",
           "availableUntil": "2027-01-14T23:59:59Z",
           "isPerformance": false,
-          "status": "new",
-          "changedFields": []
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         }
       ],
       "numFound": 5,
@@ -15275,9 +15286,9 @@
           "priceEur": 29.99,
           "currency": "EUR",
           "online": false,
-          "inStoreNow": false,
+          "inStoreNow": true,
           "onlineAvailable": false,
-          "availabilityBadge": "μόνο στο κατάστημα από 02.01. - 05.01.",
+          "availabilityBadge": "μόνο στο κατάστημα 02.01. - 05.01.",
           "category": "Κόσμοι της ανάγκης/Κατάστημα DIY & κήπος/Εργαστήριο & Υλικό",
           "url": "https://www.lidl.gr/p/parkside-performance-epanafortizomenos-provoleas-ergasias-pala-4000-b1/p11112412",
           "warrantyYears": null,
@@ -18158,8 +18169,8 @@
           "shortTitle": "Bovenfrees PARKSIDE® POF1200",
           "image": "https://www.lidl.be/assets/gcp6ba5e5d20ed247488aa403c52dae2a78.jpg",
           "brand": "PARKSIDE®",
-          "price": 49.99,
-          "priceEur": 49.99,
+          "price": 29.99,
+          "priceEur": 29.99,
           "currency": "EUR",
           "online": true,
           "inStoreNow": false,
@@ -18175,9 +18186,13 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
+          "status": "changed",
+          "changedFields": [
+            "price"
+          ],
+          "previous": {
+            "price": 49.99
+          }
         },
         {
           "id": 100398569,
@@ -18369,8 +18384,8 @@
           "shortTitle": "PARKSIDE PERFORMANCE® Excentrische schuurmachine 20 V PAESP20/ vlakschuurmachine 20 V PAMSP20 PARKSIDE PERFORMANCE® (Accu-vlakschuurmachine 20V)",
           "image": "https://www.lidl.be/assets/gcpe72dc8d2d52e4e938a968bcdf2ef559f.jpg",
           "brand": "PARKSIDE PERFORMANCE®",
-          "price": 49.99,
-          "priceEur": 49.99,
+          "price": 34.99,
+          "priceEur": 34.99,
           "currency": "EUR",
           "online": null,
           "inStoreNow": null,
@@ -18390,9 +18405,13 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": true,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
+          "status": "changed",
+          "changedFields": [
+            "price"
+          ],
+          "previous": {
+            "price": 49.99
+          }
         },
         {
           "id": 100405727,
@@ -18424,35 +18443,6 @@
           "previous": {}
         },
         {
-          "id": 100399592,
-          "key": "525250",
-          "ean": "525250",
-          "title": "PARKSIDE® Bovenfrees PARKSIDE® POF1200",
-          "shortTitle": "Bovenfrees PARKSIDE® POF1200",
-          "image": "https://www.lidl.be/assets/gcpd1fc85e836444e018f2ba0538e4f656b.jpg",
-          "brand": "PARKSIDE®",
-          "price": 49.99,
-          "priceEur": 49.99,
-          "currency": "EUR",
-          "online": true,
-          "inStoreNow": false,
-          "onlineAvailable": true,
-          "availabilityBadge": "Leverbaar",
-          "category": "Werelden van nood/Bouwmarkt & tuin/Elektrisch gereedschap",
-          "url": "https://www.lidl.be/p/nl-BE/parkside-bovenfrees-parkside-pof1200/p100399592",
-          "warrantyYears": null,
-          "isX20vTeam": false,
-          "competitorReference": null,
-          "worthIt": false,
-          "worthItReasons": [],
-          "availableFrom": null,
-          "availableUntil": null,
-          "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
-        },
-        {
           "id": 100377822,
           "key": "449854",
           "ean": "449854",
@@ -18460,8 +18450,8 @@
           "shortTitle": "PARKSIDE® Wandhouders gereedschap PARKSIDE® (2 dubbele houders)",
           "image": "https://www.lidl.be/assets/gcpe5e917fce2524f029c64a206eaf888ee.jpeg",
           "brand": "PARKSIDE®",
-          "price": 7.99,
-          "priceEur": 7.99,
+          "price": 3.99,
+          "priceEur": 3.99,
           "currency": "EUR",
           "online": null,
           "inStoreNow": null,
@@ -18477,9 +18467,13 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
+          "status": "changed",
+          "changedFields": [
+            "price"
+          ],
+          "previous": {
+            "price": 7.99
+          }
         },
         {
           "id": 100407166,
@@ -18580,8 +18574,8 @@
           "shortTitle": "Reciprozaag PARKSIDE® »PFS 850 C3«",
           "image": "https://www.lidl.be/assets/gcpb2221f603bf245b68148e0a13a7ce766.jpg",
           "brand": "PARKSIDE®",
-          "price": 44.99,
-          "priceEur": 44.99,
+          "price": 24.99,
+          "priceEur": 24.99,
           "currency": "EUR",
           "online": true,
           "inStoreNow": true,
@@ -18589,6 +18583,39 @@
           "availabilityBadge": "Ook in de winkel ",
           "category": "Werelden van nood/Bouwmarkt & tuin/Elektrisch gereedschap",
           "url": "https://www.lidl.be/p/nl-BE/parkside-reciprozaag-parkside-pfs-850-c3/p100406638",
+          "warrantyYears": null,
+          "isX20vTeam": false,
+          "competitorReference": null,
+          "worthIt": false,
+          "worthItReasons": [],
+          "availableFrom": null,
+          "availableUntil": null,
+          "isPerformance": false,
+          "status": "changed",
+          "changedFields": [
+            "price"
+          ],
+          "previous": {
+            "price": 44.99
+          }
+        },
+        {
+          "id": 100399592,
+          "key": "525250",
+          "ean": "525250",
+          "title": "PARKSIDE® Bovenfrees PARKSIDE® POF1200",
+          "shortTitle": "Bovenfrees PARKSIDE® POF1200",
+          "image": "https://www.lidl.be/assets/gcpd1fc85e836444e018f2ba0538e4f656b.jpg",
+          "brand": "PARKSIDE®",
+          "price": 49.99,
+          "priceEur": 49.99,
+          "currency": "EUR",
+          "online": true,
+          "inStoreNow": false,
+          "onlineAvailable": true,
+          "availabilityBadge": "Leverbaar",
+          "category": "Werelden van nood/Bouwmarkt & tuin/Elektrisch gereedschap",
+          "url": "https://www.lidl.be/p/nl-BE/parkside-bovenfrees-parkside-pof1200/p100399592",
           "warrantyYears": null,
           "isX20vTeam": false,
           "competitorReference": null,
@@ -18638,8 +18665,8 @@
           "shortTitle": "Accuklopboormachine 20 V PARKSIDE PERFORMANCE® PPSBSA20",
           "image": "https://www.lidl.be/assets/gcpc7c6117b82774b518a1d53f6fc7192af.jpg",
           "brand": "PARKSIDE PERFORMANCE®",
-          "price": 89.99,
-          "priceEur": 89.99,
+          "price": 54.99,
+          "priceEur": 54.99,
           "currency": "EUR",
           "online": true,
           "inStoreNow": false,
@@ -18659,9 +18686,13 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": true,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
+          "status": "changed",
+          "changedFields": [
+            "price"
+          ],
+          "previous": {
+            "price": 89.99
+          }
         },
         {
           "id": 100405597,
@@ -18681,6 +18712,35 @@
           "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
           "url": "https://www.lidl.be/p/nl-BE/parkside-accuschroefboormachine-12-v-parkside-pbsa12-met-accu-en-oplader/p100405597",
           "warrantyYears": 3,
+          "isX20vTeam": false,
+          "competitorReference": null,
+          "worthIt": false,
+          "worthItReasons": [],
+          "availableFrom": null,
+          "availableUntil": null,
+          "isPerformance": false,
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
+        },
+        {
+          "id": 100394413,
+          "key": "485313",
+          "ean": "485313",
+          "title": "PARKSIDE® Boorset PARKSIDE®",
+          "shortTitle": "Boorset PARKSIDE®",
+          "image": "https://www.lidl.be/assets/gcpc1a335d083004a55bc0ba445ed86e969.jpg",
+          "brand": "PARKSIDE®",
+          "price": 9.99,
+          "priceEur": 9.99,
+          "currency": "EUR",
+          "online": true,
+          "inStoreNow": false,
+          "onlineAvailable": true,
+          "availabilityBadge": "Leverbaar",
+          "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
+          "url": "https://www.lidl.be/p/nl-BE/parkside-boorset-parkside/p100394413",
+          "warrantyYears": null,
           "isX20vTeam": false,
           "competitorReference": null,
           "worthIt": false,
@@ -18738,35 +18798,6 @@
           "availabilityBadge": "Leverbaar",
           "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
           "url": "https://www.lidl.be/p/nl-BE/parkside-acculedlamp-12-v-parkside-pllb12/p100406073",
-          "warrantyYears": null,
-          "isX20vTeam": false,
-          "competitorReference": null,
-          "worthIt": false,
-          "worthItReasons": [],
-          "availableFrom": null,
-          "availableUntil": null,
-          "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
-        },
-        {
-          "id": 100394413,
-          "key": "485313",
-          "ean": "485313",
-          "title": "PARKSIDE® Boorset PARKSIDE®",
-          "shortTitle": "Boorset PARKSIDE®",
-          "image": "https://www.lidl.be/assets/gcpc1a335d083004a55bc0ba445ed86e969.jpg",
-          "brand": "PARKSIDE®",
-          "price": 9.99,
-          "priceEur": 9.99,
-          "currency": "EUR",
-          "online": true,
-          "inStoreNow": false,
-          "onlineAvailable": true,
-          "availabilityBadge": "Leverbaar",
-          "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
-          "url": "https://www.lidl.be/p/nl-BE/parkside-boorset-parkside/p100394413",
           "warrantyYears": null,
           "isX20vTeam": false,
           "competitorReference": null,
@@ -18903,35 +18934,6 @@
           "previous": {}
         },
         {
-          "id": 100342928,
-          "key": "373212",
-          "ean": "373212",
-          "title": "Plasmasnijder PARKSIDE® PPS40",
-          "shortTitle": "Plasmasnijder PARKSIDE® PPS40",
-          "image": "https://www.lidl.be/assets/gcp43ec478a62f24c8fbff9b950cdb06aa5.jpeg",
-          "brand": "PARKSIDE®",
-          "price": 159.0,
-          "priceEur": 159.0,
-          "currency": "EUR",
-          "online": true,
-          "inStoreNow": false,
-          "onlineAvailable": true,
-          "availabilityBadge": "Leverbaar",
-          "category": "Werelden van nood/Bouwmarkt & tuin/Elektrisch gereedschap",
-          "url": "https://www.lidl.be/p/nl-BE/plasmasnijder-parkside-pps40/p100342928",
-          "warrantyYears": 3,
-          "isX20vTeam": false,
-          "competitorReference": null,
-          "worthIt": false,
-          "worthItReasons": [],
-          "availableFrom": null,
-          "availableUntil": null,
-          "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
-        },
-        {
           "id": 100399043,
           "key": "496270",
           "ean": "496270",
@@ -18990,23 +18992,23 @@
           "previous": {}
         },
         {
-          "id": 100379378,
-          "key": "460831",
-          "ean": "460831",
-          "title": "Boormachinetoebehoren PARKSIDE® (polijstset)",
-          "shortTitle": "Boormachinetoebehoren PARKSIDE® (polijstset)",
-          "image": "https://www.lidl.be/assets/gcpafef2624ee5a4a589a58f5c9ad5b0407.jpeg",
+          "id": 100342928,
+          "key": "373212",
+          "ean": "373212",
+          "title": "Plasmasnijder PARKSIDE® PPS40",
+          "shortTitle": "Plasmasnijder PARKSIDE® PPS40",
+          "image": "https://www.lidl.be/assets/gcp43ec478a62f24c8fbff9b950cdb06aa5.jpeg",
           "brand": "PARKSIDE®",
-          "price": 3.99,
-          "priceEur": 3.99,
+          "price": 159.0,
+          "priceEur": 159.0,
           "currency": "EUR",
-          "online": null,
-          "inStoreNow": null,
+          "online": true,
+          "inStoreNow": false,
           "onlineAvailable": true,
           "availabilityBadge": "Leverbaar",
-          "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
-          "url": "https://www.lidl.be/p/nl-BE/boormachinetoebehoren-parkside/p100379378002",
-          "warrantyYears": null,
+          "category": "Werelden van nood/Bouwmarkt & tuin/Elektrisch gereedschap",
+          "url": "https://www.lidl.be/p/nl-BE/plasmasnijder-parkside-pps40/p100342928",
+          "warrantyYears": 3,
           "isX20vTeam": false,
           "competitorReference": null,
           "worthIt": false,
@@ -19052,6 +19054,39 @@
           "previous": {}
         },
         {
+          "id": 100379378,
+          "key": "460831",
+          "ean": "460831",
+          "title": "Boormachinetoebehoren PARKSIDE® (polijstset)",
+          "shortTitle": "Boormachinetoebehoren PARKSIDE® (polijstset)",
+          "image": "https://www.lidl.be/assets/gcpafef2624ee5a4a589a58f5c9ad5b0407.jpeg",
+          "brand": "PARKSIDE®",
+          "price": 2.99,
+          "priceEur": 2.99,
+          "currency": "EUR",
+          "online": null,
+          "inStoreNow": null,
+          "onlineAvailable": true,
+          "availabilityBadge": "Leverbaar",
+          "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
+          "url": "https://www.lidl.be/p/nl-BE/boormachinetoebehoren-parkside/p100379378002",
+          "warrantyYears": null,
+          "isX20vTeam": false,
+          "competitorReference": null,
+          "worthIt": false,
+          "worthItReasons": [],
+          "availableFrom": null,
+          "availableUntil": null,
+          "isPerformance": false,
+          "status": "changed",
+          "changedFields": [
+            "price"
+          ],
+          "previous": {
+            "price": 3.99
+          }
+        },
+        {
           "id": 100404519,
           "key": "529045",
           "ean": "529045",
@@ -19081,22 +19116,22 @@
           "previous": {}
         },
         {
-          "id": 100391963,
-          "key": "480698",
-          "ean": "480698",
-          "title": "PARKSIDE® Bovenfrees PARKSIDE® POF1200",
-          "shortTitle": "Bovenfrees PARKSIDE® POF1200",
-          "image": "https://www.lidl.be/assets/gcpf7bcf1c67f1f410c8759f7c8a0701f7c.png",
+          "id": 100380073,
+          "key": "459050",
+          "ean": "459050",
+          "title": "LED-werklamp PARKSIDE®",
+          "shortTitle": "LED-werklamp PARKSIDE®",
+          "image": "https://www.lidl.be/assets/gcpaca2fbff9f9e4df6ae2ed544b819af7c.jpeg",
           "brand": "PARKSIDE®",
-          "price": 49.99,
-          "priceEur": 49.99,
+          "price": 24.99,
+          "priceEur": 24.99,
           "currency": "EUR",
           "online": true,
           "inStoreNow": false,
           "onlineAvailable": true,
           "availabilityBadge": "Leverbaar",
-          "category": "Werelden van nood/Bouwmarkt & tuin/Elektrisch gereedschap",
-          "url": "https://www.lidl.be/p/nl-BE/parkside-bovenfrees-parkside-pof1200/p100391963",
+          "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
+          "url": "https://www.lidl.be/p/nl-BE/led-werklamp-parkside/p100380073",
           "warrantyYears": null,
           "isX20vTeam": false,
           "competitorReference": null,
@@ -19155,35 +19190,6 @@
           "availabilityBadge": "Leverbaar",
           "category": "Werelden van nood/Bouwmarkt & tuin/Handgereedschap",
           "url": "https://www.lidl.be/p/nl-BE/krimptangenset-parkside/p100381436",
-          "warrantyYears": null,
-          "isX20vTeam": false,
-          "competitorReference": null,
-          "worthIt": false,
-          "worthItReasons": [],
-          "availableFrom": null,
-          "availableUntil": null,
-          "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
-        },
-        {
-          "id": 100380073,
-          "key": "459050",
-          "ean": "459050",
-          "title": "LED-werklamp PARKSIDE®",
-          "shortTitle": "LED-werklamp PARKSIDE®",
-          "image": "https://www.lidl.be/assets/gcpaca2fbff9f9e4df6ae2ed544b819af7c.jpeg",
-          "brand": "PARKSIDE®",
-          "price": 24.99,
-          "priceEur": 24.99,
-          "currency": "EUR",
-          "online": true,
-          "inStoreNow": false,
-          "onlineAvailable": true,
-          "availabilityBadge": "Leverbaar",
-          "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
-          "url": "https://www.lidl.be/p/nl-BE/led-werklamp-parkside/p100380073",
           "warrantyYears": null,
           "isX20vTeam": false,
           "competitorReference": null,
@@ -19324,8 +19330,8 @@
           "shortTitle": "Accuklopboormachine 20 V PARKSIDE PERFORMANCE® PPSBSA20 met accu en oplader",
           "image": "https://www.lidl.be/assets/gcp0b96b15f69bd4a7392325a0131773c07.png",
           "brand": "PARKSIDE®",
-          "price": 109.0,
-          "priceEur": 109.0,
+          "price": 79.99,
+          "priceEur": 79.99,
           "currency": "EUR",
           "online": true,
           "inStoreNow": false,
@@ -19345,9 +19351,13 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": true,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
+          "status": "changed",
+          "changedFields": [
+            "price"
+          ],
+          "previous": {
+            "price": 109.0
+          }
         },
         {
           "id": 100398814,
@@ -19379,6 +19389,35 @@
           "previous": {}
         },
         {
+          "id": 100391963,
+          "key": "480698",
+          "ean": "480698",
+          "title": "PARKSIDE® Bovenfrees PARKSIDE® POF1200",
+          "shortTitle": "Bovenfrees PARKSIDE® POF1200",
+          "image": "https://www.lidl.be/assets/gcpf7bcf1c67f1f410c8759f7c8a0701f7c.png",
+          "brand": "PARKSIDE®",
+          "price": 49.99,
+          "priceEur": 49.99,
+          "currency": "EUR",
+          "online": true,
+          "inStoreNow": false,
+          "onlineAvailable": true,
+          "availabilityBadge": "Leverbaar",
+          "category": "Werelden van nood/Bouwmarkt & tuin/Elektrisch gereedschap",
+          "url": "https://www.lidl.be/p/nl-BE/parkside-bovenfrees-parkside-pof1200/p100391963",
+          "warrantyYears": null,
+          "isX20vTeam": false,
+          "competitorReference": null,
+          "worthIt": false,
+          "worthItReasons": [],
+          "availableFrom": null,
+          "availableUntil": null,
+          "isPerformance": false,
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
+        },
+        {
           "id": 800014060,
           "key": "800014060",
           "ean": "800014060",
@@ -19386,8 +19425,8 @@
           "shortTitle": "Accuboorhamer 12 V PARKSIDE® PBHA12 met Accu 12 V, 2 Ah PAPK12 met oplader PARKSIDE® PLGK12",
           "image": "https://www.lidl.be/assets/gcp00787b7036534376a3fa1dc3e6b9c58e.png",
           "brand": "PARKSIDE®",
-          "price": 42.99,
-          "priceEur": 42.99,
+          "price": 29.99,
+          "priceEur": 29.99,
           "currency": "EUR",
           "online": true,
           "inStoreNow": false,
@@ -19403,38 +19442,13 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
-        },
-        {
-          "id": 100381667,
-          "key": "457942",
-          "ean": "457942",
-          "title": "Boorset PARKSIDE®",
-          "shortTitle": "Boorset PARKSIDE®",
-          "image": "https://www.lidl.be/assets/gcpe9cc4ee7091b423db0f91bbe2b0b1908.jpg",
-          "brand": "PARKSIDE®",
-          "price": 8.99,
-          "priceEur": 8.99,
-          "currency": "EUR",
-          "online": true,
-          "inStoreNow": false,
-          "onlineAvailable": true,
-          "availabilityBadge": "Leverbaar",
-          "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
-          "url": "https://www.lidl.be/p/nl-BE/boorset-parkside/p100381667",
-          "warrantyYears": null,
-          "isX20vTeam": false,
-          "competitorReference": null,
-          "worthIt": false,
-          "worthItReasons": [],
-          "availableFrom": null,
-          "availableUntil": null,
-          "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
+          "status": "changed",
+          "changedFields": [
+            "price"
+          ],
+          "previous": {
+            "price": 42.99
+          }
         },
         {
           "id": 100405657,
@@ -19465,6 +19479,35 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": true,
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
+        },
+        {
+          "id": 100381667,
+          "key": "457942",
+          "ean": "457942",
+          "title": "Boorset PARKSIDE®",
+          "shortTitle": "Boorset PARKSIDE®",
+          "image": "https://www.lidl.be/assets/gcpe9cc4ee7091b423db0f91bbe2b0b1908.jpg",
+          "brand": "PARKSIDE®",
+          "price": 8.99,
+          "priceEur": 8.99,
+          "currency": "EUR",
+          "online": true,
+          "inStoreNow": false,
+          "onlineAvailable": true,
+          "availabilityBadge": "Leverbaar",
+          "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
+          "url": "https://www.lidl.be/p/nl-BE/boorset-parkside/p100381667",
+          "warrantyYears": null,
+          "isX20vTeam": false,
+          "competitorReference": null,
+          "worthIt": false,
+          "worthItReasons": [],
+          "availableFrom": null,
+          "availableUntil": null,
+          "isPerformance": false,
           "status": "same",
           "changedFields": [],
           "previous": {}
@@ -19700,8 +19743,8 @@
           "shortTitle": "Werfradio PARKSIDE® PRFMA20",
           "image": "https://www.lidl.be/assets/gcp48c5007eef44402b8f6d2f1046a37718.jpeg",
           "brand": "PARKSIDE®",
-          "price": 76.99,
-          "priceEur": 76.99,
+          "price": 59.99,
+          "priceEur": 59.99,
           "currency": "EUR",
           "online": true,
           "inStoreNow": false,
@@ -19717,9 +19760,13 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
+          "status": "changed",
+          "changedFields": [
+            "price"
+          ],
+          "previous": {
+            "price": 76.99
+          }
         },
         {
           "id": 100378108,
@@ -19867,35 +19914,6 @@
           "previous": {}
         },
         {
-          "id": 100377807,
-          "key": "449847",
-          "ean": "449847",
-          "title": "PARKSIDE® Diamant tegelboorset PARKSIDE® (tegelboor M5)",
-          "shortTitle": "PARKSIDE® Diamant tegelboorset PARKSIDE® (tegelboor M5)",
-          "image": "https://www.lidl.be/assets/gcp67fff7cbdd884b72a7f1302830bd122e.jpeg",
-          "brand": "PARKSIDE®",
-          "price": 12.99,
-          "priceEur": 12.99,
-          "currency": "EUR",
-          "online": null,
-          "inStoreNow": null,
-          "onlineAvailable": true,
-          "availabilityBadge": "Leverbaar",
-          "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
-          "url": "https://www.lidl.be/p/nl-BE/parkside-diamant-tegelboorset-parkside/p100377807003",
-          "warrantyYears": null,
-          "isX20vTeam": false,
-          "competitorReference": null,
-          "worthIt": false,
-          "worthItReasons": [],
-          "availableFrom": null,
-          "availableUntil": null,
-          "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
-        },
-        {
           "id": 100379818,
           "key": "458921",
           "ean": "458921",
@@ -19912,6 +19930,35 @@
           "availabilityBadge": "Leverbaar",
           "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
           "url": "https://www.lidl.be/p/nl-BE/hijsband-1-000-2-000-kg-parkside/p100379818",
+          "warrantyYears": null,
+          "isX20vTeam": false,
+          "competitorReference": null,
+          "worthIt": false,
+          "worthItReasons": [],
+          "availableFrom": null,
+          "availableUntil": null,
+          "isPerformance": false,
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
+        },
+        {
+          "id": 100377807,
+          "key": "449847",
+          "ean": "449847",
+          "title": "PARKSIDE® Diamant tegelboorset PARKSIDE® (tegelboor M5)",
+          "shortTitle": "PARKSIDE® Diamant tegelboorset PARKSIDE® (tegelboor M5)",
+          "image": "https://www.lidl.be/assets/gcp67fff7cbdd884b72a7f1302830bd122e.jpeg",
+          "brand": "PARKSIDE®",
+          "price": 12.99,
+          "priceEur": 12.99,
+          "currency": "EUR",
+          "online": null,
+          "inStoreNow": null,
+          "onlineAvailable": true,
+          "availabilityBadge": "Leverbaar",
+          "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
+          "url": "https://www.lidl.be/p/nl-BE/parkside-diamant-tegelboorset-parkside/p100377807003",
           "warrantyYears": null,
           "isX20vTeam": false,
           "competitorReference": null,
@@ -19954,10 +20001,10 @@
           "previous": {}
         }
       ],
-      "numFound": 1082,
+      "numFound": 1083,
       "brandCounts": {
         "PARKSIDE": 878,
-        "PARKSIDE PERFORMANCE": 198,
+        "PARKSIDE PERFORMANCE": 199,
         "LUPILU": 4,
         "SILVERCREST KITCHEN TOOLS": 2
       }
@@ -21098,6 +21145,64 @@
       "error": null,
       "products": [
         {
+          "id": 11043826,
+          "key": "523346",
+          "ean": "523346",
+          "title": "PARKSIDE Σετ καστάνια με καρυδάκια",
+          "shortTitle": "Σετ καστάνια με καρυδάκια",
+          "image": "https://www.lidl.com.cy/assets/gcpc92fffa196534f09892f9eeaeb4863af.png",
+          "brand": "PARKSIDE",
+          "price": 7.99,
+          "priceEur": 7.99,
+          "currency": "EUR",
+          "online": false,
+          "inStoreNow": true,
+          "onlineAvailable": false,
+          "availabilityBadge": "μόνο στο κατάστημα 30.12.",
+          "category": "Κόσμοι της ανάγκης/Κατάστημα DIY & κήπος/Εργαλεία χειρός",
+          "url": "https://www.lidl.com.cy/p/parkside-set-kastania-me-karydakia/p11043826",
+          "warrantyYears": null,
+          "isX20vTeam": false,
+          "competitorReference": null,
+          "worthIt": false,
+          "worthItReasons": [],
+          "availableFrom": "2026-12-29T22:00:00+00:00",
+          "availableUntil": "2027-01-05T21:59:59+00:00",
+          "isPerformance": false,
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
+        },
+        {
+          "id": 11109702,
+          "key": "515879",
+          "ean": "515879",
+          "title": "PARKSIDE Σετ καστάνια και καρυδάκι γενικής χρήσης/ πολύκλειδα",
+          "shortTitle": "Σετ καστάνια και καρυδάκι γενικής χρήσης/ πολύκλειδα",
+          "image": "https://www.lidl.com.cy/assets/gcp55c8a0f889214fddb8efb31bf2914c11.png",
+          "brand": "PARKSIDE",
+          "price": 7.99,
+          "priceEur": 7.99,
+          "currency": "EUR",
+          "online": false,
+          "inStoreNow": true,
+          "onlineAvailable": false,
+          "availabilityBadge": "μόνο στο κατάστημα 30.12.",
+          "category": "Κόσμοι της ανάγκης/Κατάστημα DIY & κήπος/Εργαλεία χειρός",
+          "url": "https://www.lidl.com.cy/p/parkside-set-kastania-kai-karydaki-genikis-crisis-polykleida/p11109702",
+          "warrantyYears": null,
+          "isX20vTeam": false,
+          "competitorReference": null,
+          "worthIt": false,
+          "worthItReasons": [],
+          "availableFrom": "2026-12-29T22:00:00+00:00",
+          "availableUntil": "2027-01-05T21:59:59+00:00",
+          "isPerformance": false,
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
+        },
+        {
           "id": 11109697,
           "key": "515875",
           "ean": "515875",
@@ -21172,64 +21277,6 @@
           "availabilityBadge": "μόνο στο κατάστημα 30.12.",
           "category": "Κόσμοι της ανάγκης/Κατάστημα DIY & κήπος/Ηλεκτρικά εργαλεία",
           "url": "https://www.lidl.com.cy/p/parkside-kateti-freza/p11121264",
-          "warrantyYears": null,
-          "isX20vTeam": false,
-          "competitorReference": null,
-          "worthIt": false,
-          "worthItReasons": [],
-          "availableFrom": "2026-12-29T22:00:00+00:00",
-          "availableUntil": "2027-01-05T21:59:59+00:00",
-          "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
-        },
-        {
-          "id": 11043826,
-          "key": "523346",
-          "ean": "523346",
-          "title": "PARKSIDE Σετ καστάνια με καρυδάκια",
-          "shortTitle": "Σετ καστάνια με καρυδάκια",
-          "image": "https://www.lidl.com.cy/assets/gcpc92fffa196534f09892f9eeaeb4863af.png",
-          "brand": "PARKSIDE",
-          "price": 7.99,
-          "priceEur": 7.99,
-          "currency": "EUR",
-          "online": false,
-          "inStoreNow": true,
-          "onlineAvailable": false,
-          "availabilityBadge": "μόνο στο κατάστημα 30.12.",
-          "category": "Κόσμοι της ανάγκης/Κατάστημα DIY & κήπος/Εργαλεία χειρός",
-          "url": "https://www.lidl.com.cy/p/parkside-set-kastania-me-karydakia/p11043826",
-          "warrantyYears": null,
-          "isX20vTeam": false,
-          "competitorReference": null,
-          "worthIt": false,
-          "worthItReasons": [],
-          "availableFrom": "2026-12-29T22:00:00+00:00",
-          "availableUntil": "2027-01-05T21:59:59+00:00",
-          "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
-        },
-        {
-          "id": 11109702,
-          "key": "515879",
-          "ean": "515879",
-          "title": "PARKSIDE Σετ καστάνια και καρυδάκι γενικής χρήσης/ πολύκλειδα",
-          "shortTitle": "Σετ καστάνια και καρυδάκι γενικής χρήσης/ πολύκλειδα",
-          "image": "https://www.lidl.com.cy/assets/gcp55c8a0f889214fddb8efb31bf2914c11.png",
-          "brand": "PARKSIDE",
-          "price": 7.99,
-          "priceEur": 7.99,
-          "currency": "EUR",
-          "online": false,
-          "inStoreNow": true,
-          "onlineAvailable": false,
-          "availabilityBadge": "μόνο στο κατάστημα 30.12.",
-          "category": "Κόσμοι της ανάγκης/Κατάστημα DIY & κήπος/Εργαλεία χειρός",
-          "url": "https://www.lidl.com.cy/p/parkside-set-kastania-kai-karydaki-genikis-crisis-polykleida/p11109702",
           "warrantyYears": null,
           "isX20vTeam": false,
           "competitorReference": null,
@@ -21870,35 +21917,6 @@
           "previous": {}
         },
         {
-          "id": 100401483,
-          "key": "525530",
-          "ean": "525530",
-          "title": "PARKSIDE® Elektrische tacker",
-          "shortTitle": "Elektrische tacker",
-          "image": "https://www.lidl.nl/assets/gcpceb5c0b9b49c45d2a67939fff7e3e25f.jpg",
-          "brand": "PARKSIDE®",
-          "price": 11.99,
-          "priceEur": 11.99,
-          "currency": "EUR",
-          "online": true,
-          "inStoreNow": false,
-          "onlineAvailable": true,
-          "availabilityBadge": "Leverbaar",
-          "category": "Werelden van nood/Bouwmarkt & tuin/Elektrisch gereedschap",
-          "url": "https://www.lidl.nl/p/parkside-elektrische-tacker/p100401483",
-          "warrantyYears": null,
-          "isX20vTeam": false,
-          "competitorReference": null,
-          "worthIt": false,
-          "worthItReasons": [],
-          "availableFrom": null,
-          "availableUntil": "2026-05-05T21:59:59+00:00",
-          "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
-        },
-        {
           "id": 100401307,
           "key": "520728",
           "ean": "520728",
@@ -22260,6 +22278,38 @@
           "previous": {}
         },
         {
+          "id": 100405727,
+          "key": "507528",
+          "ean": "507528",
+          "title": "PARKSIDE® 20 V Accu-grastrimmer - 24 cm (Excl. accu en lader)",
+          "shortTitle": "20 V Accu-grastrimmer - 24 cm (Excl. accu en lader)",
+          "image": "https://www.lidl.nl/assets/gcp69e47e6d25ca4f1eba897292726464e6.jpg",
+          "brand": "PARKSIDE®",
+          "price": 24.99,
+          "priceEur": 24.99,
+          "currency": "EUR",
+          "online": true,
+          "inStoreNow": false,
+          "onlineAvailable": true,
+          "availabilityBadge": "Leverbaar",
+          "category": "Werelden van nood/Bouwmarkt & tuin/Tuinuitrusting & tuingereedschap",
+          "url": "https://www.lidl.nl/p/parkside-20-v-accu-grastrimmer-24-cm-excl-accu-en-lader/p100405727",
+          "warrantyYears": null,
+          "isX20vTeam": true,
+          "competitorReference": null,
+          "worthIt": true,
+          "worthItReasons": [
+            {
+              "type": "x20v"
+            }
+          ],
+          "availableFrom": null,
+          "availableUntil": null,
+          "isPerformance": false,
+          "status": "new",
+          "changedFields": []
+        },
+        {
           "id": 100405670,
           "key": "506414",
           "ean": "506414",
@@ -22489,8 +22539,9 @@
           "availableFrom": null,
           "availableUntil": null,
           "isPerformance": true,
-          "status": "new",
-          "changedFields": []
+          "status": "same",
+          "changedFields": [],
+          "previous": {}
         },
         {
           "id": 100398333,
@@ -22959,19 +23010,19 @@
           "id": 100395547,
           "key": "484035",
           "ean": "484035",
-          "title": "PARKSIDE® Heren kersttrui",
-          "shortTitle": "Heren kersttrui",
-          "image": "https://www.lidl.nl/assets/gcp20839c2cbb624bb88a6e58f3a28f5300.jpg",
+          "title": "PARKSIDE® Heren kersttrui (Rood, S)",
+          "shortTitle": "PARKSIDE® Heren kersttrui (Rood, S)",
+          "image": "https://www.lidl.nl/assets/gcp7fcc060a76624fe8a177717ee8a6b96f.jpg",
           "brand": "PARKSIDE®",
           "price": 9.99,
           "priceEur": 9.99,
           "currency": "EUR",
-          "online": true,
-          "inStoreNow": false,
+          "online": null,
+          "inStoreNow": null,
           "onlineAvailable": true,
           "availabilityBadge": "Leverbaar",
           "category": "Werelden van nood/Bouwmarkt & tuin/Werkkleding",
-          "url": "https://www.lidl.nl/p/parkside-heren-kersttrui/p100395547",
+          "url": "https://www.lidl.nl/p/parkside-heren-kersttrui/p100395547006",
           "warrantyYears": null,
           "isX20vTeam": false,
           "competitorReference": null,
@@ -22980,9 +23031,13 @@
           "availableFrom": null,
           "availableUntil": "2025-12-05T22:59:59+00:00",
           "isPerformance": false,
-          "status": "same",
-          "changedFields": [],
-          "previous": {}
+          "status": "changed",
+          "changedFields": [
+            "online"
+          ],
+          "previous": {
+            "online": true
+          }
         },
         {
           "id": 100400993,
@@ -23453,10 +23508,10 @@
           "previous": {}
         }
       ],
-      "numFound": 966,
+      "numFound": 967,
       "brandCounts": {
         "PARKSIDE": 812,
-        "PARKSIDE PERFORMANCE": 145,
+        "PARKSIDE PERFORMANCE": 146,
         "LUPILU": 4,
         "SILVERCREST KITCHEN TOOLS": 3,
         "PLAYTIVE": 1,
@@ -23693,7 +23748,7 @@
       "title": "PARKSIDE PERFORMANCE 12 V Akku-Bohrschrauber-Starterset",
       "image": "https://imgproxy-retcat.assets.schwarz/SzgfXUr4yznRqCWMMHned-_c7dnWVjM8LLVVZjD9mVI/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS85NUJGMTU4MzBDOEJFMkYzODA2N0I0NzA/xQjBFQjZDRDdDNTgyM0E0Q0E4NzlBNEEyQzg3OUQxMjc5MTIzNDU1LnBuZw.png",
       "category": "Bedürfniswelten/Baumarkt & Garten/Akkuwerkzeuge",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "522266",
@@ -23757,7 +23812,7 @@
       "title": "PARKSIDE PERFORMANCE 12 V Akku-Feinbohrschleifer",
       "image": "https://imgproxy-retcat.assets.schwarz/BCY2vYTnViZb-ZsI0S9TQ8n1PqNjMPa4dQKZeMGdngU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS84NThCQTgwRjlBMjBDRjUyNkMwRTBEMTQ/4M0UwNDNDMkM2QUVCMDcyNzcwODFDRTlDMjdEQzFBQ0NCN0UxQUVCLnBuZw.png",
       "category": "Bedürfniswelten/Baumarkt & Garten/Akkuwerkzeuge",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "514450",
@@ -23978,7 +24033,7 @@
           "url": "https://www.lidl.gr/p/parkside-performance-epanafortizomenos-provoleas-ergasias-pala-4000-b1/p11112412",
           "availableFrom": "2027-01-01T22:00:00+00:00",
           "availableUntil": "2027-01-05T21:59:59+00:00",
-          "availabilityBadge": "μόνο στο κατάστημα από 02.01. - 05.01."
+          "availabilityBadge": "μόνο στο κατάστημα 02.01. - 05.01."
         },
         {
           "country": "ch",
@@ -24013,7 +24068,7 @@
       "title": "PARKSIDE PERFORMANCE Akku-Arbeitsstrahler",
       "image": "https://imgproxy-retcat.assets.schwarz/56_pMyczK4PJyZeafnwSXSeg20Le48k2VYE8c_jOZPA/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80QUUzQTAxRkM3NDIxNEFEMzhCQzVCOUN/BOThFQ0Y5QkI2MUNGMEEyMzI3OTFDRUFBNERCMEJGNTAyOTY2RkI1LnBuZw.png",
       "category": "Bedürfniswelten/Baumarkt & Garten/Werkstatt & Eisenwaren",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "495710",
@@ -24098,7 +24153,7 @@
       "title": "PARKSIDE PERFORMANCE Akkus multifunkciós szerszám",
       "image": "https://www.lidl.hu/assets/gcp8466d3e88bfc4dddbdc901e3b3d573df.png",
       "category": "A szükség világai/Barkácsáruház és kert/Akkumulátoros szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "541091",
@@ -24451,7 +24506,7 @@
       "title": "Parkside Performance Bateria 12 V - 2,5 Ah",
       "image": "https://www.lidl.pt/assets/gcp82121933d9e44b76a380a06726a07123.png",
       "category": "Mundos de necessidade/Loja de bricolage e jardim/Ferramentas de bateria",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "514439",
@@ -24611,7 +24666,7 @@
       "title": "PARKSIDE PERFORMANCE Conjunto Combinado de Ferramentas com Baterias",
       "image": "https://www.lidl.pt/assets/gcp1ffa9942f53d420db619bebfc779f215.png",
       "category": "Mundos de necessidade/Loja de bricolage e jardim/Ferramentas de bateria",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "545353",
@@ -25290,7 +25345,7 @@
       "title": "PARKSIDE PERFORMANCE Férfi bélelt profi munkásdzseki",
       "image": "https://www.lidl.hu/assets/gcp3225cdeabfbe4a4d9265411e08251455.png",
       "category": "A szükség világai/Barkácsáruház és kert/Munkaruha",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "479069",
@@ -25591,7 +25646,7 @@
       "title": "PARKSIDE PERFORMANCE Laminat- und Parkettspachtel",
       "image": "https://imgproxy-retcat.assets.schwarz/94uaw5FrmVpzCQqyGlxY_uPxXXyiW5lfkDdYBDTXpkk/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9GNzk1Qzc1MTAwQjVGMjlGRkJCRUIyRjk/5OUY2NDEyMkU0ODc0RTMyMURFNTQ4N0JCRjE5MkU0Nzg0OUYzNzYyLnBuZw.png",
       "category": "Bedürfniswelten/Baumarkt & Garten/Bauen & Renovieren",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "485311",
@@ -26023,7 +26078,7 @@
       "title": "PARKSIDE PERFORMANCE Profi fényvisszaverő 3 az 1-ben munkáskabát",
       "image": "https://www.lidl.hu/assets/gcp4db3eb0da351433c94f45f2e2c416601.png",
       "category": "A szükség világai/Barkácsáruház és kert/Munkaruha",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "515646",
@@ -26285,7 +26340,7 @@
       "title": "PARKSIDE PERFORMANCE Profi munkásnadrág",
       "image": "https://www.lidl.hu/assets/gcp360075fcc31446f881fbf83379324cb7.png",
       "category": "A szükség világai/Barkácsáruház és kert/Munkaruha",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "515658",
@@ -26405,7 +26460,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium akkumulátor, 12 Ah",
       "image": "https://www.lidl.hu/assets/gcp32f90825d1f746168012e5f5c72d0a72.png",
       "category": "A szükség világai/Barkácsáruház és kert/Akkumulátoros szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "540713",
@@ -26437,7 +26492,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium akkumulátor, 4 Ah",
       "image": "https://www.lidl.hu/assets/gcp54c0d40547fe4608bcd5d6f664740f96.png",
       "category": "A szükség világai/Barkácsáruház és kert/Akkumulátoros szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -26510,7 +26565,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium akkumulátor, 8 Ah",
       "image": "https://www.lidl.hu/assets/gcp81314e764f954e45b45c44af764cd706.png",
       "category": "A szükség világai/Barkácsáruház és kert/Akkumulátoros szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -26597,16 +26652,6 @@
       ],
       "currentListings": [
         {
-          "country": "de",
-          "price": 34.99,
-          "priceEur": 34.99,
-          "currency": "EUR",
-          "url": "https://www.lidl.de/p/parkside-performance-20-v-12-a-smart-akku-ladegeraet-plgs-2012-a1-ohne-akku/p100407810",
-          "availableFrom": null,
-          "availableUntil": null,
-          "availabilityBadge": "lieferbar"
-        },
-        {
           "country": "sk",
           "price": 18.99,
           "priceEur": 18.99,
@@ -26631,7 +26676,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium akkumulátortöltő",
       "image": "https://www.lidl.hu/assets/gcp8fdd1817bd694fe09691751c3d8f1e8c.png",
       "category": "A szükség világai/Barkácsáruház és kert/Akkumulátoros szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -26714,7 +26759,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium akkus fúró- és vésőkalapács",
       "image": "https://www.lidl.hu/assets/gcp874672078ac74c8fb32d9d9c17886bee.png",
       "category": "A szükség világai/Barkácsáruház és kert/Akkumulátoros szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "546537",
@@ -26752,7 +26797,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium akkus fúró-csavarozó",
       "image": "https://www.lidl.hu/assets/gcpb5e3969e2f9a4b52af81703a1f100d27.png",
       "category": "A szükség világai/Barkácsáruház és kert/Akkumulátoros szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "547090",
@@ -26801,7 +26846,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium akkus hőlégfúvó",
       "image": "https://www.lidl.hu/assets/gcp7b0f30e6bda44ec9aa81db346bb999d1.png",
       "category": "A szükség világai/Barkácsáruház és kert/Akkumulátoros szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "521701",
@@ -26858,7 +26903,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium akkus kardfűrész",
       "image": "https://www.lidl.hu/assets/gcpb128d2923f864e7cb7e193be2aed41de.png",
       "category": "A szükség világai/Barkácsáruház és kert/Akkumulátoros szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "514442",
@@ -26931,7 +26976,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium akkus körfűrész",
       "image": "https://www.lidl.hu/assets/gcp2fe6c705c6734f82add1cc2987fa835d.png",
       "category": "A szükség világai/Barkácsáruház és kert/Akkumulátoros szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "514445",
@@ -27045,7 +27090,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium akkus sarokcsiszoló",
       "image": "https://www.lidl.hu/assets/gcp58d824437d264215b92a4cdb27b7ae28.png",
       "category": "A szükség világai/Barkácsáruház és kert/Akkumulátoros szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "51443701",
@@ -27122,7 +27167,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium akkus ütvecsavarozó 1/4''",
       "image": "https://www.lidl.hu/assets/gcpa2fb75f7579f4f0f829626ee697b06f3.png",
       "category": "A szükség világai/Barkácsáruház és kert/Akkumulátoros szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "521716",
@@ -27188,7 +27233,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium akkus ütvefúró-csavarozó",
       "image": "https://www.lidl.hu/assets/gcp411aa6f319534de8b6636ee8639c51e2.png",
       "category": "A szükség világai/Barkácsáruház és kert/Akkumulátoros szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "521713",
@@ -27257,7 +27302,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium akkus ütvefúró-csavarozó készlet",
       "image": "https://www.lidl.hu/assets/gcpa198393d82f247e6879e2b28af885b21.png",
       "category": "A szükség világai/Barkácsáruház és kert/Akkumulátoros szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "521708",
@@ -27317,7 +27362,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium dugókulcs- és bitkészlet",
       "image": "https://www.lidl.hu/assets/gcp0d0472b35ba645bb81d56b70f3f87a43.png",
       "category": "A szükség világai/Barkácsáruház és kert/Kézi szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "521739",
@@ -27399,7 +27444,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium dugókulcskészlet 1/2''",
       "image": "https://www.lidl.hu/assets/gcp4e855b568b5044bd85b042c2a0eecbd1.png",
       "category": "A szükség világai/Barkácsáruház és kert/Kézi szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "521703",
@@ -27477,7 +27522,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium kardfűrészlapkészlet",
       "image": "https://www.lidl.hu/assets/gcp2b7fcc2c9a604ef280167de2fb90c317.png",
       "category": "A szükség világai/Barkácsáruház és kert/Műhely és hardver",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "528066",
@@ -27518,7 +27563,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium keresztvonalas szintezőlézer",
       "image": "https://www.lidl.hu/assets/gcp8be8e3fc7144498a9108a6cef5eae763.png",
       "category": "A szükség világai/Barkácsáruház és kert/Akkumulátoros szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "449968",
@@ -27546,7 +27591,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium körfűrészlap",
       "image": "https://www.lidl.hu/assets/gcp06cf87b4e662461fba133e20a924b06d.png",
       "category": "A szükség világai/Barkácsáruház és kert/Műhely és hardver",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -27614,7 +27659,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium menetvágó készlet",
       "image": "https://www.lidl.hu/assets/gcp9314aaa4a7304eca863df59f16e8e668.png",
       "category": "A szükség világai/Barkácsáruház és kert/Kézi szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "514434",
@@ -27713,7 +27758,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium popszegecshúzó-készlet",
       "image": "https://www.lidl.hu/assets/gcp9ab9ee19089347fd9528eb19e48a109c.png",
       "category": "A szükség világai/Barkácsáruház és kert/Kézi szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "506408",
@@ -27790,7 +27835,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium sarokcsiszoló kiegészítők",
       "image": "https://www.lidl.hu/assets/gcpcb2e4b65d9494ae2baca00776caed3d8.png",
       "category": "A szükség világai/Barkácsáruház és kert/Műhely és hardver",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -27883,7 +27928,7 @@
       "title": "PARKSIDE PERFORMANCE Prémium ütésálló bitkészlet",
       "image": "https://www.lidl.hu/assets/gcpa1330885a8b64bbf80c3c39eaf69ce02.png",
       "category": "A szükség világai/Barkácsáruház és kert/Műhely és hardver",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "508302",
@@ -28166,7 +28211,7 @@
       "title": "PARKSIDE PERFORMANCE Szabadonfutó racsnis hajtókar",
       "image": "https://www.lidl.hu/assets/gcpf11f20ea4296439eac6ac4e4ad7231c5.png",
       "category": "A szükség világai/Barkácsáruház és kert/Kézi szerszámok",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "445894",
@@ -28817,7 +28862,7 @@
       "title": "PARKSIDE PERFORMANCE Λαμάκια συνδετικά",
       "image": "https://www.lidl-hellas.gr/assets/gcp55d9bd152fd440c49b3c19e0ad3817ca.png",
       "category": "Κόσμοι της ανάγκης/Κατάστημα DIY & κήπος/Εργαστήριο & Υλικό",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "509727",
@@ -29173,7 +29218,7 @@
       "title": "PARKSIDE PERFORMANCE Στεγανοποιητικό παρκέ / Κόλλα κατασκευαστική",
       "image": "https://www.lidl-hellas.gr/assets/gcpba6108913c28402fb7eb84cc782ba272.png",
       "category": "Κόσμοι της ανάγκης/Κατάστημα DIY & κήπος/Κτίριο & ανακαίνιση",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "521698",
@@ -29682,7 +29727,7 @@
       "title": "PARKSIDE PERFORMANCE® 12 V / 2,5 Ah Akku »PAPK 12 2.5 A1« und Ladegerät »PLGK 12 6.0 A1«",
       "image": "https://www.lidl.de/assets/gcp3cf4d4a8e833493b9fa0ef3110667bf7.jpeg",
       "category": "Bedürfniswelten/Baumarkt & Garten/Akkuwerkzeuge",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -29847,7 +29892,7 @@
       "title": "PARKSIDE PERFORMANCE® 12 V Accu-schroefboormachine - 35 Nm (Excl. accu en lader)",
       "image": "https://www.lidl.nl/assets/gcp8560044ab22647f189e16a3530a44d90.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -29974,7 +30019,7 @@
       "title": "PARKSIDE PERFORMANCE® 12 V Accu-schroefboormachine set - 35 Nm (Incl. 2 Ah accu en 2,4 A lader)",
       "image": "https://www.lidl.nl/assets/gcp29c6176d359e43a0b37753421c678b30.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -30179,10 +30224,10 @@
           "price": 36.99,
           "priceEur": 36.99,
           "currency": "EUR",
-          "url": "https://www.lidl.de/p/parkside-performance-12-v-akku-exzenterschleifer-paesp-12-li-a1-akku-schwingschleifer-passp-12-li-a1-ohne-akku-und-ladegeraet/p100394309002",
+          "url": "https://www.lidl.de/p/parkside-performance-12-v-akku-exzenterschleifer-paesp-12-li-a1-akku-schwingschleifer-passp-12-li-a1-ohne-akku-und-ladegeraet/p100394309",
           "availableFrom": null,
           "availableUntil": null,
-          "availabilityBadge": "lieferbar"
+          "availabilityBadge": "demnächst bestellbar"
         },
         {
           "country": "fr",
@@ -30229,7 +30274,7 @@
       "title": "PARKSIDE PERFORMANCE® 12 V Accu-schuurmachine - excentrisch of vlak (Excl. accu en lader) (Vlakschuurmachine)",
       "image": "https://www.lidl.nl/assets/gcp322972e21aa14c94bb7f3782f51f8f13.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -30293,7 +30338,7 @@
       "title": "PARKSIDE PERFORMANCE® 12 V Akku-Wyrzynarka »PPSTKA 12 A1«, bez akumulatora i ładowarki.",
       "image": "https://www.lidl.pl/assets/gcp69cb4378a8004648b7d68cd83940623c.jpg",
       "category": "Światy potrzeb/Sklep dla majsterkowiczów i ogród/Narzędzia akumulatorowe",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -30399,17 +30444,29 @@
       "title": "PARKSIDE PERFORMANCE® 20 V / 8 Ah Smart-Akku »PAPS 208 A1«",
       "image": "https://www.lidl.de/assets/gcp959e62e36cfa4b90a3e0252189085de6.jpeg",
       "category": "Bedürfniswelten/Baumarkt & Garten/Akkuwerkzeuge",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "460913",
       "ean": "460913",
       "firstSeenAt": "2026-12-02T06:19:14.374993+00:00",
       "countriesSeen": [
-        "de"
+        "de",
+        "es"
       ],
-      "currentListings": [],
-      "currentlyListed": false,
+      "currentListings": [
+        {
+          "country": "es",
+          "price": 59.99,
+          "priceEur": 59.99,
+          "currency": "EUR",
+          "url": "https://www.lidl.es/p/parkside-performance-20-v-8-ah-bateria-inteligente/p100381102",
+          "availableFrom": null,
+          "availableUntil": null,
+          "availabilityBadge": "Disponible online"
+        }
+      ],
+      "currentlyListed": true,
       "priceHistory": [
         {
           "date": "2026-12-02T06:19:14.374993+00:00",
@@ -30422,12 +30479,16 @@
         {
           "date": "2026-12-21T01:47:06.063041+00:00",
           "priceEur": 69.99
+        },
+        {
+          "date": "2027-01-02T00:59:13.795398+00:00",
+          "priceEur": 59.99
         }
       ],
-      "title": "PARKSIDE PERFORMANCE® 20 V / 8 Ah Smart-Akku »PAPS 208 A1«",
-      "image": "https://www.lidl.de/assets/gcp45d05c88b30b448183000021a038b67d.jpeg",
-      "category": "Bedürfniswelten/Baumarkt & Garten/Akkuwerkzeuge",
-      "lastSeenAt": "2026-12-23T08:01:17.138318+00:00"
+      "title": "PARKSIDE PERFORMANCE® 20 V 8 Ah Batería inteligente",
+      "image": "https://www.lidl.es/assets/gcp45d05c88b30b448183000021a038b67d.jpeg",
+      "category": "Mundos de necesidad/Tienda de bricolaje y jardín/Herramientas a batería",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "485599",
@@ -30461,7 +30522,7 @@
       "title": "PARKSIDE PERFORMANCE® 20 V Accu-boorhamer - 3 J (Excl. accu en lader)",
       "image": "https://www.lidl.nl/assets/gcp5c088c55cdde4fdf8fc41ab8e6de0c89.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -30599,7 +30660,7 @@
       "title": "PARKSIDE PERFORMANCE® 20 V Accu-invalzaag - Ø 140 mm (Excl. accu en lader)",
       "image": "https://www.lidl.nl/assets/gcp5194b93c4a904432ba7dd0be40a7dfe1.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -30853,7 +30914,7 @@
       "title": "PARKSIDE PERFORMANCE® 20 V Accu-metaalcirkelzaag - Ø 190 mm (Excl. accu en lader)",
       "image": "https://www.lidl.nl/assets/gcp7911f404a4a04f3bb576c6fed2afd760.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -31049,7 +31110,7 @@
       "title": "PARKSIDE PERFORMANCE® 20 V Accu-schuurmachine - excentrisch of vlak (Excl. accu en lader) (Vlakschuurmachine)",
       "image": "https://www.lidl.nl/assets/gcp25f828198f5445799bdf14d3e5e2cf18.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "517915",
@@ -31080,7 +31141,7 @@
       "title": "PARKSIDE PERFORMANCE® 20 V Accu-takkenschaar (Excl. accu en lader)",
       "image": "https://www.lidl.nl/assets/gcp12a8bb2cf59640b5a2cd6a3ab1f211c8.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Tuinuitrusting & tuingereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -31146,7 +31207,7 @@
       "title": "PARKSIDE PERFORMANCE® 20 V Acculader Smart - 12 A (Excl. accu)",
       "image": "https://www.lidl.nl/assets/gcp0b3908d2d26247eda4715de6b2b4d378.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -31427,7 +31488,7 @@
       "title": "PARKSIDE PERFORMANCE® 20 V Bluetooth-speaker (Excl. accu en lader)",
       "image": "https://www.lidl.nl/assets/gcp4be534a273a04e7da12c8eaf4860bd50.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -31589,7 +31650,7 @@
       "title": "PARKSIDE PERFORMANCE® 20 V Smart accu - 4 Ah",
       "image": "https://www.lidl.nl/assets/gcpa85b9bdc93ca4354b3bd5c13d854b06c.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -31659,7 +31720,7 @@
       "title": "PARKSIDE PERFORMANCE® 20 V Smart acculader - 12 A (Excl. accu)",
       "image": "https://www.lidl.nl/assets/gcp851c300fb5e245028c5b6140aa5589d5.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -31873,7 +31934,7 @@
       "title": "PARKSIDE PERFORMANCE® Accu boorhamer SDS-plus 12 V PARKSIDE PERFORMANCE® PBHAP12 A1",
       "image": "https://www.lidl.be/assets/gcp3aaec4b4a42b444bb31f410c92e7f374.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -31973,7 +32034,7 @@
       "title": "PARKSIDE PERFORMANCE® Accu-kettingzaag 40 V zonder accu's en lader",
       "image": "https://www.lidl.nl/assets/gcp5edbb4ecc67a43c39f14cc429e3b86f8.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Tuinuitrusting & tuingereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -32032,7 +32093,7 @@
       "title": "PARKSIDE PERFORMANCE® Accucombihamer 20 V PARKSIDE PERFORMANCE® PPAKH20",
       "image": "https://www.lidl.be/assets/gcp40a4029193004b28bb64541c63f09d75.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -32119,7 +32180,7 @@
       "title": "PARKSIDE PERFORMANCE® Accucombihamer 20 V PARKSIDE PERFORMANCE® PPAKH20 met smart accu en oplader",
       "image": "https://www.lidl.be/assets/gcp8fb66af55c844c3db06589eb9aad7b76.png",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-15T13:04:36.645162+00:00",
@@ -32189,7 +32250,7 @@
       "title": "PARKSIDE PERFORMANCE® Accugrasmaaier 40 V PARKSIDE PERFORMANCE® PPRMA40",
       "image": "https://www.lidl.be/assets/gcpd5bcf1994bba4b17ac183c8521ee7acb.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Tuinuitrusting & tuingereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -32274,7 +32335,7 @@
       "title": "PARKSIDE PERFORMANCE® Accuheteluchtpistool 20 V PARKSIDE PERFORMANCE® PPHLGA20 met accu en lader",
       "image": "https://www.lidl.be/assets/gcpa04ecc5969354cf18f53eb45779f199c.png",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "480904",
@@ -32325,7 +32386,7 @@
       "title": "PARKSIDE PERFORMANCE® Accuklopboormachine 12 V PARKSIDE PERFORMANCE® PSBSAP12",
       "image": "https://www.lidl.be/assets/gcpd71bf3e0be2344d08b9943358489197d.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -32446,8 +32507,8 @@
       "currentListings": [
         {
           "country": "be",
-          "price": 89.99,
-          "priceEur": 89.99,
+          "price": 54.99,
+          "priceEur": 54.99,
           "currency": "EUR",
           "url": "https://www.lidl.be/p/nl-BE/parkside-performance-accuklopboormachine-20-v-parkside-performance-ppsbsa20/p100405665",
           "availableFrom": null,
@@ -32459,7 +32520,7 @@
       "title": "PARKSIDE PERFORMANCE® Accuklopboormachine 20 V PARKSIDE PERFORMANCE® PPSBSA20",
       "image": "https://www.lidl.be/assets/gcpc7c6117b82774b518a1d53f6fc7192af.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -32476,6 +32537,10 @@
         {
           "date": "2026-11-12T01:09:18.923521+00:00",
           "priceEur": 89.99
+        },
+        {
+          "date": "2027-01-02T00:59:13.795398+00:00",
+          "priceEur": 54.99
         }
       ]
     },
@@ -32506,7 +32571,7 @@
       "title": "PARKSIDE PERFORMANCE® Acculedschijnwerper 20 V PARKSIDE PERFORMANCE® PPLSA20",
       "image": "https://www.lidl.be/assets/gcpc2834cd880294d62aaef834b3e7d6b07.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -32646,9 +32711,9 @@
           "priceEur": 59.99,
           "currency": "EUR",
           "url": "https://www.lidl.sk/p/parkside-performance-aku-razovy-utahovak-ppdssa-20-li-b2-bez-akumulatora/p100405709",
-          "availableFrom": null,
-          "availableUntil": "2026-05-31T21:59:59+00:00",
-          "availabilityBadge": "Čoskoro dostupné"
+          "availableFrom": "2027-01-17T23:00:00+00:00",
+          "availableUntil": "2027-01-24T22:59:59+00:00",
+          "availabilityBadge": "Aj v predajniach od 18.01. - 24.01."
         },
         {
           "country": "be",
@@ -32665,7 +32730,7 @@
       "title": "PARKSIDE PERFORMANCE® Accuslagmoersleutel 20 V PARKSIDE PERFORMANCE® PPDSSA20",
       "image": "https://www.lidl.be/assets/gcpb15c3f1787b041619f3ebd2a69d813b7.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -32835,7 +32900,7 @@
       "title": "PARKSIDE PERFORMANCE® Aku excentrická bruska PAESP 12-Li A2 / Aku vibrační bruska PASSP 12-Li A2 – bez akumulátoru a nabíječky",
       "image": "https://www.lidl.cz/assets/gcpaf605a88664f4756828fcb001ebcdc71.jpg",
       "category": "Světy potřeb/Obchod pro kutily a zahrada/Bateriové nástroje",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -33037,7 +33102,7 @@
       "title": "PARKSIDE PERFORMANCE® Aku príklepová vŕtačka 20 V PSBSAP 20-Li C3 - bez akumulátora",
       "image": "https://www.lidl.sk/assets/gcp060b6fe5a03b4aee901cb66a456d98b2.jpg",
       "category": "Svety potrieb/Obchod pre domácich majstrov a záhrada/Nástroje na batérie",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -33238,7 +33303,7 @@
       "title": "PARKSIDE PERFORMANCE® Aku rázový uťahovák PPDSSA 12 A1 – bez akumulátora",
       "image": "https://www.lidl.sk/assets/gcp182f0e556fcc4773ac39699b594e8814.jpg",
       "category": "Svety potrieb/Obchod pre domácich majstrov a záhrada/Nástroje na batérie",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -33460,7 +33525,7 @@
       "title": "PARKSIDE PERFORMANCE® Aku vŕtací skrutkovač PBSPA 12 E4 – bez akumulátora",
       "image": "https://www.lidl.sk/assets/gcp88bf68a5d35f4168bbec6ba4a4be5e03.jpg",
       "category": "Svety potrieb/Obchod pre domácich majstrov a záhrada/Nástroje na batérie",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-24T12:04:40.192088+00:00",
@@ -33703,7 +33768,7 @@
       "title": "PARKSIDE PERFORMANCE® Akumulátor 12 V/2,5 Ah PAPK 12 2.5 B1 + Nabíjačka 6 A PLGK 12 6.0 B1",
       "image": "https://www.lidl.sk/assets/gcpb20e6b46f2874b8d92841808a89988ca.png",
       "category": "Svety potrieb/Obchod pre domácich majstrov a záhrada/Nástroje na batérie",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -33853,7 +33918,7 @@
       "title": "PARKSIDE PERFORMANCE® Atornillador de impacto a batería de 20 V »PASSP 20-Li C4«, sin batería ni cargador.",
       "image": "https://www.lidl.es/assets/gcpfa7d0a33fa8340ab8223804668dbfe8c.jpg",
       "category": "Mundos de necesidad/Tienda de bricolaje y jardín/Herramientas a batería",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -33932,7 +33997,7 @@
       "title": "PARKSIDE PERFORMANCE® Atornillador de impacto a batería de 20 V »PDSSAP 20-Li D3«, sin batería ni cargador.",
       "image": "https://www.lidl.es/assets/gcpc74bdaaf4f87411b993aebfb40cf59e4.jpg",
       "category": "Mundos de necesidad/Tienda de bricolaje y jardín/Herramientas a batería",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -33992,7 +34057,7 @@
       "title": "PARKSIDE PERFORMANCE® Atornilladora taladradora inalámbrica de 20 V «PSBSAP 20-Li C3», sin batería ni cargador",
       "image": "https://www.lidl.es/assets/gcp5cc36e9d7427483ead45ab3e47a8ab37.jpeg",
       "category": "Mundos de necesidad/Tienda de bricolaje y jardín/Herramientas a batería",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -34081,6 +34146,16 @@
       ],
       "currentListings": [
         {
+          "country": "de",
+          "price": 42.99,
+          "priceEur": 42.99,
+          "currency": "EUR",
+          "url": "https://www.lidl.de/p/parkside-performance-20-v-4-ah-smart-akku-paps-204-b1-mit-cell-balancing/p100395394",
+          "availableFrom": null,
+          "availableUntil": null,
+          "availabilityBadge": "lieferbar"
+        },
+        {
           "country": "es",
           "price": 29.99,
           "priceEur": 29.99,
@@ -34095,7 +34170,7 @@
       "title": "PARKSIDE PERFORMANCE® Batería inteligente de 20 V / 4 Ah »PAPS 204 B1«, con Cell Balancing.",
       "image": "https://www.lidl.es/assets/gcpfb5179b3218c4351b70756d35c2d7077.jpg",
       "category": "Mundos de necesidad/Tienda de bricolaje y jardín/Herramientas a batería",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -34252,7 +34327,7 @@
       "title": "PARKSIDE PERFORMANCE® Benzínová kosačka PPBRM 53 B2",
       "image": "https://www.lidl.sk/assets/gcp860e70ea5ffb4870ad1960b10b6b3700.jpg",
       "category": "Svety potrieb/Obchod pre domácich majstrov a záhrada/Záhradné vybavenie a záhradné náradie",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -34427,7 +34502,7 @@
       "title": "PARKSIDE PERFORMANCE® Cirkelzaag 1800 W - Ø 190 mm",
       "image": "https://www.lidl.nl/assets/gcpa592ea468dd1460ea4d6cb800d14a4ab.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Elektrisch gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -34545,7 +34620,7 @@
       "title": "PARKSIDE PERFORMANCE® Cirkelzaagblad 190 mm",
       "image": "https://www.lidl.nl/assets/gcp8f74e3cf02f443cba1a85e2ee8901e1e.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -34647,7 +34722,7 @@
       "title": "PARKSIDE PERFORMANCE® Cirkelzaagblad »PKSBP 19024 A1 / PKSBP 19048 A1 / PKSBP 19060 A1«, Ø 190 mm. (24 tanden)",
       "image": "https://www.lidl.nl/assets/gcp9baadc37158240ca8fa3c48795830d75.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -34719,7 +34794,7 @@
       "title": "PARKSIDE PERFORMANCE® Destornillador de formón, 15 piezas.",
       "image": "https://www.lidl.es/assets/gcp886e51ea5bd3431c9f5bd15058b75494.jpg",
       "category": "Mundos de necesidad/Tienda de bricolaje y jardín/Herramientas manuales",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -34795,7 +34870,7 @@
       "title": "PARKSIDE PERFORMANCE® Diamantboorkronen PARKSIDE PERFORMANCE® (ø 83 mm)",
       "image": "https://www.lidl.be/assets/gcp9af11b23f9ab4a1090589ad431ad6b41.jpeg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -34929,7 +35004,7 @@
       "title": "PARKSIDE PERFORMANCE® Diamantboren",
       "image": "https://www.lidl.nl/assets/gcp7b4869b8d59e4338bd14dc6c938d5edb.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -35134,7 +35209,7 @@
       "title": "PARKSIDE PERFORMANCE® Elektrická reťazová píla PPEKS 2500 A1",
       "image": "https://www.lidl.sk/assets/gcp4b550c3395f848328d3809bc3416a74b.jpg",
       "category": "Svety potrieb/Obchod pre domácich majstrov a záhrada/Záhradné vybavenie a záhradné náradie",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -35242,7 +35317,7 @@
       "title": "PARKSIDE PERFORMANCE® Elektrický hoblík PPEH 950 A1",
       "image": "https://www.lidl.sk/assets/gcpa9fe880fb86e41d791e6618b2d96a639.jpg",
       "category": "Svety potrieb/Obchod pre domácich majstrov a záhrada/Elektrické náradie",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -35328,7 +35403,7 @@
       "title": "PARKSIDE PERFORMANCE® Elektrische kettingzaag 2500 W",
       "image": "https://www.lidl.nl/assets/gcp4790a88b8454480aaec70f577a1dfc3c.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Tuinuitrusting & tuingereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -35476,7 +35551,7 @@
           "url": "https://www.lidl.cz/p/parkside-performance-aku-vibracni-bruska-pamsp-20-li-a1-aku-excentricka-bruska-paesp-20-li-a1-bez-akumulatoru-a-nabijecky/p100383175002",
           "availableFrom": null,
           "availableUntil": null,
-          "availabilityBadge": "Již brzy skladem"
+          "availabilityBadge": "Skladem online"
         },
         {
           "country": "sk",
@@ -35490,8 +35565,8 @@
         },
         {
           "country": "be",
-          "price": 49.99,
-          "priceEur": 49.99,
+          "price": 34.99,
+          "priceEur": 34.99,
           "currency": "EUR",
           "url": "https://www.lidl.be/p/nl-BE/parkside-performance-excentrische-schuurmachine-20-v-paesp20-vlakschuurmachine-20-v-pamsp20-parkside-performance/p100383175002",
           "availableFrom": null,
@@ -35503,7 +35578,7 @@
       "title": "PARKSIDE PERFORMANCE® Excentrische schuurmachine 20 V PAESP20/ vlakschuurmachine 20 V PAMSP20 PARKSIDE PERFORMANCE® (Accu-vlakschuurmachine 20V)",
       "image": "https://www.lidl.be/assets/gcpe72dc8d2d52e4e938a968bcdf2ef559f.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -35552,6 +35627,10 @@
         {
           "date": "2026-12-22T16:18:59.575591+00:00",
           "priceEur": 43.99
+        },
+        {
+          "date": "2027-01-02T00:59:13.795398+00:00",
+          "priceEur": 34.99
         }
       ]
     },
@@ -35587,7 +35666,7 @@
       "title": "PARKSIDE PERFORMANCE® Gamme de pinces, forgées et trempées à l'huile (pince universelle)",
       "image": "https://www.lidl.fr/assets/gcpfa152de71a054f4f8e2d87f9de20f9f9.png",
       "category": "Mondes de besoins/Bricolage & Jardinage/Outils à main",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -35799,7 +35878,7 @@
       "title": "PARKSIDE PERFORMANCE® LED-bouwlamp 360°",
       "image": "https://www.lidl.nl/assets/gcp673e9392ce204dd8adc5290dea9682c9.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Werkplaats & Hardware",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -35877,7 +35956,7 @@
       "title": "PARKSIDE PERFORMANCE® Lijadora excéntrica »PPEXS 750 B2«",
       "image": "https://www.lidl.es/assets/gcp5b887947e31740589b8412d1aa5f0edb.jpg",
       "category": "Mundos de necesidad/Tienda de bricolaje y jardín/Herramientas eléctricas",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -36015,7 +36094,7 @@
       "title": "PARKSIDE PERFORMANCE® Martillo combinado a batería de 20 V »PKHAP 2058 A1«, sin batería ni cargador.",
       "image": "https://www.lidl.es/assets/gcp5e8351be886b4aa88b649779572b1a53.jpg",
       "category": "Mundos de necesidad/Tienda de bricolaje y jardín/Herramientas a batería",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "504703",
@@ -36111,7 +36190,7 @@
       "title": "PARKSIDE PERFORMANCE® Mochila con batería de 20 V / 40 V »PPRA 20 A1«, sin batería ni cargador.",
       "image": "https://www.lidl.es/assets/gcp67a9cb2364d94d11803caac69faed82c.jpg",
       "category": "Mundos de necesidad/Tienda de bricolaje y jardín/Herramientas a batería",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -36322,7 +36401,7 @@
       "title": "PARKSIDE PERFORMANCE® Multitool 550 W",
       "image": "https://www.lidl.nl/assets/gcp72891cd4617544bf84d4965f02235d55.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Elektrisch gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -36454,7 +36533,7 @@
       "title": "PARKSIDE PERFORMANCE® Nůžky na větve",
       "image": "https://www.lidl.cz/assets/gcp0ea83dcaeaa1458ba7c09cdba5c616c8.png",
       "category": "Světy potřeb/Obchod pro kutily a zahrada/Zahradní technika a zahradní nářadí",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "800013783",
@@ -36976,7 +37055,7 @@
       "title": "PARKSIDE PERFORMANCE® Sada hadicových spojek, 4dílná",
       "image": "https://www.lidl.cz/assets/gcp9d4e7884c2c44f2983da78df1609e844.png",
       "category": "Světy potřeb/Obchod pro kutily a zahrada/Zahradní technika a zahradní nářadí",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "546106",
@@ -37007,7 +37086,7 @@
       "title": "PARKSIDE PERFORMANCE® Sada přípojek na vodovodní kohoutek, 6dílná",
       "image": "https://www.lidl.cz/assets/gcpca54265d82744295b37e28abd9c4e1ae.png",
       "category": "Světy potřeb/Obchod pro kutily a zahrada/Zahradní technika a zahradní nářadí",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "506421",
@@ -37229,7 +37308,7 @@
       "title": "PARKSIDE PERFORMANCE® Smart nabíjačka akumulátora 20 V/12 A PLGS 2012 A1",
       "image": "https://www.lidl.sk/assets/gcp2b44904406b241fa8d621eaeb624d29f.jpg",
       "category": "Svety potrieb/Obchod pre domácich majstrov a záhrada/Nástroje na batérie",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -37287,7 +37366,7 @@
       "title": "PARKSIDE PERFORMANCE® Smart nabíjačka na akumulátor 20 V/12 A PLGS 2012 A1",
       "image": "https://www.lidl.sk/assets/gcpdfbe6cb147d14ff9b0d25a22ef7be1fb.jpg",
       "category": "Svety potrieb/Obchod pre domácich majstrov a záhrada/Nástroje na batérie",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -37413,7 +37492,7 @@
       "title": "PARKSIDE PERFORMANCE® Súprava skrutkovačov, 13-dielna",
       "image": "https://www.lidl.sk/assets/gcpa94b7af5c84a4f16969a7881826c729b.jpg",
       "category": "Svety potrieb/Obchod pre domácich majstrov a záhrada/Ručné náradie",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "480892",
@@ -37490,7 +37569,7 @@
       "title": "PARKSIDE PERFORMANCE® Tapijtreiniger PARKSIDE PERFORMANCE® PPWS10",
       "image": "https://www.lidl.be/assets/gcpc71cc9e6dcb64ad1898ef42aeab61b69.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Elektrisch gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -37671,7 +37750,7 @@
       "title": "PARKSIDE PERFORMANCE® Zelfinstellende steeksleutels - 3-delig",
       "image": "https://www.lidl.nl/assets/gcpf64952dffdb347fb9e4cff333ea07779.jpg",
       "category": "Werelden van nood/Bouwmarkt & tuin/Handgereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -37855,7 +37934,7 @@
       "title": "PARKSIDE® Accugrasmaaier 40 V PARKSIDE PERFORMANCE® PPRMA40 met 2 accu's en dubbele oplader",
       "image": "https://www.lidl.be/assets/gcp33e9519df5954e649fe90d832a8ecf66.png",
       "category": "Werelden van nood/Bouwmarkt & tuin/Tuinuitrusting & tuingereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -37922,7 +38001,7 @@
       "title": "PARKSIDE® Accukettingzaag 40 V PARKSIDE PERFORMANCE® PPKSA40 met 2 accu's en dubbele lader",
       "image": "https://www.lidl.be/assets/gcp23ee4d85cf0a4f4eb9935af8358c1626.png",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00",
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00",
       "priceHistory": [
         {
           "date": "2026-09-11T11:03:39.896452+00:00",
@@ -37952,8 +38031,8 @@
       "currentListings": [
         {
           "country": "be",
-          "price": 109.0,
-          "priceEur": 109.0,
+          "price": 79.99,
+          "priceEur": 79.99,
           "currency": "EUR",
           "url": "https://www.lidl.be/p/nl-BE/parkside-accuklopboormachine-20-v-parkside-performance-ppsbsa20-met-accu-en-oplader/p800014221",
           "availableFrom": null,
@@ -37978,12 +38057,16 @@
         {
           "date": "2026-12-21T18:23:14.878558+00:00",
           "priceEur": 109.0
+        },
+        {
+          "date": "2027-01-02T00:59:13.795398+00:00",
+          "priceEur": 79.99
         }
       ],
       "title": "PARKSIDE® Accuklopboormachine 20 V PARKSIDE PERFORMANCE® PPSBSA20 met accu en oplader",
       "image": "https://www.lidl.be/assets/gcp0b96b15f69bd4a7392325a0131773c07.png",
       "category": "Werelden van nood/Bouwmarkt & tuin/Batterij gereedschap",
-      "lastSeenAt": "2027-01-01T19:29:28.374622+00:00"
+      "lastSeenAt": "2027-01-02T00:59:13.795398+00:00"
     },
     {
       "key": "800014718",
